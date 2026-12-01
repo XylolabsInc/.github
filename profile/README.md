@@ -70,8 +70,8 @@ Started as signal research at Seoul National University in 2019, incorporated in
 
 | Metric | Value | Metric | Value |
 |--------|-------|--------|-------|
-| **Estimated LOC** | 9.2M | **Active days (1y)** | 366 |
-| **Total Commits** | 40.2K | **Avg / week (90d)** | 2.1K |
+| **Estimated LOC** | 9.3M | **Active days (1y)** | 366 |
+| **Total Commits** | 40.5K | **Avg / week (90d)** | 2.1K |
 | **Commits (30d)** | 16.7K | **Peak weekday** | Tue |
 | **Contributors** | 4 | | |
 
@@ -97,7 +97,7 @@ Started as signal research at Seoul National University in 2019, incorporated in
 
 ![Contributors](assets/contributors.svg)
 
-<sub>Last updated: 2026-11-30</sub>
+<sub>Last updated: 2026-12-01</sub>
 <!-- STATS_END -->
 
 ---

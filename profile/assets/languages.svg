@@ -4,32 +4,32 @@
     
       <text x="110" y="16" text-anchor="end" fill="#c9d1d9" font-size="12" font-family="Segoe UI,Helvetica,Arial,sans-serif">Python</text>
       <rect x="118" y="6" width="212" height="14" rx="3" fill="#3572a5" opacity="0.9"/>
-      <text x="336" y="16" fill="#8b949e" font-size="11" font-family="Segoe UI,Helvetica,Arial,sans-serif">3.5M (39.1%)</text>
+      <text x="336" y="16" fill="#8b949e" font-size="11" font-family="Segoe UI,Helvetica,Arial,sans-serif">3.6M (39.4%)</text>
       <text x="110" y="48" text-anchor="end" fill="#c9d1d9" font-size="12" font-family="Segoe UI,Helvetica,Arial,sans-serif">C++</text>
-      <rect x="118" y="38" width="153.28534367275182" height="14" rx="3" fill="#f34b7d" opacity="0.9"/>
-      <text x="277.2853436727518" y="48" fill="#8b949e" font-size="11" font-family="Segoe UI,Helvetica,Arial,sans-serif">2.5M (28.2%)</text>
+      <rect x="118" y="38" width="151.78900019126533" height="14" rx="3" fill="#f34b7d" opacity="0.9"/>
+      <text x="275.78900019126536" y="48" fill="#8b949e" font-size="11" font-family="Segoe UI,Helvetica,Arial,sans-serif">2.6M (28.2%)</text>
       <text x="110" y="80" text-anchor="end" fill="#c9d1d9" font-size="12" font-family="Segoe UI,Helvetica,Arial,sans-serif">TypeScript</text>
-      <rect x="118" y="70" width="70.76737146485316" height="14" rx="3" fill="#3178c6" opacity="0.9"/>
-      <text x="194.76737146485317" y="80" fill="#8b949e" font-size="11" font-family="Segoe UI,Helvetica,Arial,sans-serif">1.2M (13.0%)</text>
+      <rect x="118" y="70" width="69.11846821244886" height="14" rx="3" fill="#3178c6" opacity="0.9"/>
+      <text x="193.11846821244887" y="80" fill="#8b949e" font-size="11" font-family="Segoe UI,Helvetica,Arial,sans-serif">1.2M (12.9%)</text>
       <text x="110" y="112" text-anchor="end" fill="#c9d1d9" font-size="12" font-family="Segoe UI,Helvetica,Arial,sans-serif">C</text>
-      <rect x="118" y="102" width="44.33079620136809" height="14" rx="3" fill="#555555" opacity="0.9"/>
-      <text x="168.3307962013681" y="112" fill="#8b949e" font-size="11" font-family="Segoe UI,Helvetica,Arial,sans-serif">733.0K (8.2%)</text>
+      <rect x="118" y="102" width="43.288853938959264" height="14" rx="3" fill="#555555" opacity="0.9"/>
+      <text x="167.28885393895928" y="112" fill="#8b949e" font-size="11" font-family="Segoe UI,Helvetica,Arial,sans-serif">733.0K (8.1%)</text>
       <text x="110" y="144" text-anchor="end" fill="#c9d1d9" font-size="12" font-family="Segoe UI,Helvetica,Arial,sans-serif">Rust</text>
-      <rect x="118" y="134" width="25.405579253907703" height="14" rx="3" fill="#dea584" opacity="0.9"/>
-      <text x="149.40557925390772" y="144" fill="#8b949e" font-size="11" font-family="Segoe UI,Helvetica,Arial,sans-serif">420.0K (4.7%)</text>
+      <rect x="118" y="134" width="25.120380141495676" height="14" rx="3" fill="#dea584" opacity="0.9"/>
+      <text x="149.12038014149567" y="144" fill="#8b949e" font-size="11" font-family="Segoe UI,Helvetica,Arial,sans-serif">425.3K (4.7%)</text>
       <text x="110" y="176" text-anchor="end" fill="#c9d1d9" font-size="12" font-family="Segoe UI,Helvetica,Arial,sans-serif">Shell</text>
-      <rect x="118" y="166" width="19.96660989090256" height="14" rx="3" fill="#89e051" opacity="0.9"/>
-      <text x="143.96660989090256" y="176" fill="#8b949e" font-size="11" font-family="Segoe UI,Helvetica,Arial,sans-serif">330.1K (3.7%)</text>
+      <rect x="118" y="166" width="19.528913263948215" height="14" rx="3" fill="#89e051" opacity="0.9"/>
+      <text x="143.52891326394823" y="176" fill="#8b949e" font-size="11" font-family="Segoe UI,Helvetica,Arial,sans-serif">330.7K (3.6%)</text>
       <text x="110" y="208" text-anchor="end" fill="#c9d1d9" font-size="12" font-family="Segoe UI,Helvetica,Arial,sans-serif">JavaScript</text>
-      <rect x="118" y="198" width="6.333764934128937" height="14" rx="3" fill="#f1e05a" opacity="0.9"/>
-      <text x="130.33376493412894" y="208" fill="#8b949e" font-size="11" font-family="Segoe UI,Helvetica,Arial,sans-serif">104.7K (1.2%)</text>
+      <rect x="118" y="198" width="6.186926117797969" height="14" rx="3" fill="#f1e05a" opacity="0.9"/>
+      <text x="130.18692611779795" y="208" fill="#8b949e" font-size="11" font-family="Segoe UI,Helvetica,Arial,sans-serif">104.8K (1.2%)</text>
       <text x="110" y="240" text-anchor="end" fill="#c9d1d9" font-size="12" font-family="Segoe UI,Helvetica,Arial,sans-serif">Kotlin</text>
-      <rect x="118" y="230" width="3.81238145875848" height="14" rx="3" fill="#a97bff" opacity="0.9"/>
-      <text x="127.81238145875848" y="240" fill="#8b949e" font-size="11" font-family="Segoe UI,Helvetica,Arial,sans-serif">63.0K (0.7%)</text>
+      <rect x="118" y="230" width="3.72277599928826" height="14" rx="3" fill="#a97bff" opacity="0.9"/>
+      <text x="127.72277599928826" y="240" fill="#8b949e" font-size="11" font-family="Segoe UI,Helvetica,Arial,sans-serif">63.0K (0.7%)</text>
       <text x="110" y="272" text-anchor="end" fill="#c9d1d9" font-size="12" font-family="Segoe UI,Helvetica,Arial,sans-serif">Cuda</text>
-      <rect x="118" y="262" width="3.740570640970867" height="14" rx="3" fill="#8b8b8b" opacity="0.9"/>
-      <text x="127.74057064097087" y="272" fill="#8b949e" font-size="11" font-family="Segoe UI,Helvetica,Arial,sans-serif">61.8K (0.7%)</text>
-      <text x="110" y="304" text-anchor="end" fill="#c9d1d9" font-size="12" font-family="Segoe UI,Helvetica,Arial,sans-serif">Swift</text>
-      <rect x="118" y="294" width="3.103891503150248" height="14" rx="3" fill="#f05138" opacity="0.9"/>
-      <text x="127.10389150315025" y="304" fill="#8b949e" font-size="11" font-family="Segoe UI,Helvetica,Arial,sans-serif">51.3K (0.6%)</text>
+      <rect x="118" y="262" width="3.652653008753088" height="14" rx="3" fill="#8b8b8b" opacity="0.9"/>
+      <text x="127.65265300875309" y="272" fill="#8b949e" font-size="11" font-family="Segoe UI,Helvetica,Arial,sans-serif">61.8K (0.7%)</text>
+      <text x="110" y="304" text-anchor="end" fill="#c9d1d9" font-size="12" font-family="Segoe UI,Helvetica,Arial,sans-serif">Svelte</text>
+      <rect x="118" y="294" width="3.1310390714090834" height="14" rx="3" fill="#8b8b8b" opacity="0.9"/>
+      <text x="127.13103907140908" y="304" fill="#8b949e" font-size="11" font-family="Segoe UI,Helvetica,Arial,sans-serif">53.0K (0.6%)</text>
   </svg>
