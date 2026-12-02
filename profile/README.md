@@ -30,17 +30,17 @@
 
 ### In the Field
 
-- **Ports** — STS crane condition monitoring at a major Korean container terminal, in operation
-- **Power** — conveyor monitoring pilot and gas turbine predictive maintenance PoC
-- **Manufacturing** — battery fire precursor validation and shipyard equipment PoC
-- **Public** — 2026 on-device AI public service pilot with robots and drones
+- **Ports**: STS crane condition monitoring at a Korean container terminal, in operation
+- **Power**: conveyor monitoring pilot and gas turbine predictive maintenance PoC
+- **Manufacturing**: battery fire precursor validation and shipyard equipment PoC
+- **Public**: 2026 on-device AI public service pilot with robots and drones
 
 ### Core Tech
 
-- **Sensor hardware** — in-house multi-sensor boards with Rust `no_std` firmware
-- **Data platform** — streams high-resolution audio and sensor data from edge devices
-- **On-device AI** — anomaly models running on our sensors, and LLMs in our robot development kits
-- **Edge NPU optimization** — speech, sound and language models run on the Tensix NPU in our robot development kits, not in the cloud: open LLMs quantized to block floating-point (BFP4/BFP8) with GPTQ, our own NPU kernels and an on-device runner. Open: [quantizer](https://github.com/XylolabsInc/tensix-bfp-gptq) · [kernels](https://github.com/XylolabsInc/tensix-kernels) · [runner](https://github.com/XylolabsInc/tensix-runner) · [models on Hugging Face](https://huggingface.co/Xylolabs)
+- **Sensor hardware**: in-house multi-sensor boards with Rust `no_std` firmware
+- **Data platform**: streams high-resolution audio and sensor data from edge devices
+- **On-device AI**: anomaly models running on our sensors, and LLMs in our robot development kits
+- **Edge NPU optimization**: speech, sound and language models run on the Tensix NPU in our robot development kits, not in the cloud. Open LLMs are quantized to block floating-point (BFP4/BFP8) with GPTQ and run with our own NPU kernels and an on-device runner. Open: [quantizer](https://github.com/XylolabsInc/tensix-bfp-gptq) · [kernels](https://github.com/XylolabsInc/tensix-kernels) · [runner](https://github.com/XylolabsInc/tensix-runner) · [models on Hugging Face](https://huggingface.co/Xylolabs)
 
 ### Company
 
