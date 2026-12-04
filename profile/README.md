@@ -58,7 +58,7 @@ Started as signal research at Seoul National University in 2019, incorporated in
 | [**llama.cpp**](https://github.com/XylolabsInc/llama.cpp) | LLM inference in C/C++ |  |
 | [**omnievie-mlx**](https://github.com/XylolabsInc/omnievie-mlx) | OmniEVIE multi-vector retrieval (text, images, documents) in MLX on mlx-vlm | `Python` |
 | [**tensix-bfp-gptq**](https://github.com/XylolabsInc/tensix-bfp-gptq) | Quantize Hugging Face LLMs to Tenstorrent TT-NN's BFP4/BFP8 formats (bfloat4_b, bfloat8_b) with GPTQ, for Tensix NPUs | `Python` |
-| [**tensix-kernels**](https://github.com/XylolabsInc/tensix-kernels) | Device kernels for LLM inference on Tenstorrent Tensix NPUs, launched from Python through ttnn | `C++` |
+| [**tensix-kernels**](https://github.com/XylolabsInc/tensix-kernels) | Device kernels for LLM inference on Tenstorrent Tensix NPUs, launched from Python through ttnn | `Python` |
 | [**tensix-runner**](https://github.com/XylolabsInc/tensix-runner) | Run Hugging Face LLMs on Tenstorrent Tensix NPUs with TT-NN | `Python` |
 | [**Xylolabs-Knowledge-Engine**](https://github.com/XylolabsInc/Xylolabs-Knowledge-Engine) | Unified Knowledge Base Engine — continuously ingests Slack, Google Workspace, and Notion into a searchable AI-powered knowledge base with a Slack bot interface | `JavaScript` |
 
@@ -71,8 +71,8 @@ Started as signal research at Seoul National University in 2019, incorporated in
 | Metric | Value | Metric | Value |
 |--------|-------|--------|-------|
 | **Estimated LOC** | 9.5M | **Active days (1y)** | 366 |
-| **Total Commits** | 41.6K | **Avg / week (90d)** | 2.2K |
-| **Commits (30d)** | 17.1K | **Peak weekday** | Tue |
+| **Total Commits** | 42.1K | **Avg / week (90d)** | 2.3K |
+| **Commits (30d)** | 17.0K | **Peak weekday** | Tue |
 | **Contributors** | 4 | | |
 
 #### Languages
@@ -91,13 +91,13 @@ Started as signal research at Seoul National University in 2019, incorporated in
 
 ![Weekly Punch Card](assets/punchcard.svg)
 
-<sub>Peak hour: Tue 16:00 KST (747 commits).</sub>
+<sub>Peak hour: Tue 16:00 KST (721 commits).</sub>
 
 #### Contributor Insights
 
 ![Contributors](assets/contributors.svg)
 
-<sub>Last updated: 2026-12-03</sub>
+<sub>Last updated: 2026-12-04</sub>
 <!-- STATS_END -->
 
 ---
