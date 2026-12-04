@@ -5,8 +5,8 @@
     <img src="assets/mark_light.png" width="80" alt="Xylolabs" />
   </picture>
   <h1>Xylolabs Inc.</h1>
-  <p><strong>Edge Physical AI that catches equipment faults and runs robots.</strong></p>
-  <p>Sensors, edge AI and robots for port cranes, power plants and factories.</p>
+  <p><strong>On-device AI models that catch equipment faults and run robots.</strong></p>
+  <p>AI models, sensors and robots for port cranes, power plants and factories.</p>
   <img src="https://img.shields.io/badge/Rust-dea584?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
   <img src="https://img.shields.io/badge/Python-3572a5?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
@@ -16,14 +16,21 @@
   <a href="https://xylolabs.com/en/"><img src="https://img.shields.io/badge/xylolabs.com-website-0d1117?style=flat-square&logo=safari&logoColor=white" alt="Website" /></a>
   <a href="https://xylolabs.com/en/contact/?type=poc"><img src="https://img.shields.io/badge/Request_a-PoC-0d1117?style=flat-square" alt="Request a PoC" /></a>
   <a href="https://huggingface.co/Xylolabs"><img src="https://img.shields.io/badge/Hugging_Face-models-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
+  <p>The model quantizations we publish on <a href="https://huggingface.co/Xylolabs">Hugging Face</a> are a hobby, not part of our business.</p>
 </div>
 
 ---
+
+### AI Models
+
+- **On-device AI models**: anomaly models on our sensors, and speech, sound, vision and language models on the Tensix NPU in our robot development kits, not in the cloud
+- **NPU and AI model optimization**: open LLMs quantized to block floating-point (BFP4/BFP8) with GPTQ, run with our own NPU kernels and an on-device runner. Open: [quantizer](https://github.com/XylolabsInc/tensix-bfp-gptq) · [kernels](https://github.com/XylolabsInc/tensix-kernels) · [runner](https://github.com/XylolabsInc/tensix-runner)
 
 ### Platforms
 
 | Platform | What it does |
 |----------|--------------|
+| [**NPU & AI Model Optimization**](https://xylolabs.com/en/solutions/npu-model-optimization/) | Quantizes LLMs, VLMs and speech models to edge NPU formats and runs them on the device with our own kernels and runtime |
 | [**XyloZero**](https://xylolabs.com/en/solutions/xylo-zero/) | Edge AI that reads sensor signals with PLC and drive data to catch equipment anomalies early |
 | [**Battery Fire Early Detection**](https://xylolabs.com/en/solutions/battery-early-warning/) | Hears the acoustic precursors of thermal runaway in AGV, AMR and ESS batteries |
 | [**Autonomy & Robotics**](https://xylolabs.com/en/solutions/robotics/) | On-device AI for robot and drone patrols, VLA manipulation learning and port crane autonomy |
@@ -39,8 +46,6 @@
 
 - **Sensor hardware**: in-house multi-sensor boards with Rust `no_std` firmware
 - **Data platform**: streams high-resolution audio and sensor data from edge devices
-- **On-device AI**: anomaly models running on our sensors, and LLMs in our robot development kits
-- **Edge NPU optimization**: speech, sound and language models run on the Tensix NPU in our robot development kits, not in the cloud. Open LLMs are quantized to block floating-point (BFP4/BFP8) with GPTQ and run with our own NPU kernels and an on-device runner. Open: [quantizer](https://github.com/XylolabsInc/tensix-bfp-gptq) · [kernels](https://github.com/XylolabsInc/tensix-kernels) · [runner](https://github.com/XylolabsInc/tensix-runner) · [models on Hugging Face](https://huggingface.co/Xylolabs)
 
 ### Company
 
