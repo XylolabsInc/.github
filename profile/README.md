@@ -66,7 +66,7 @@ Started as signal research at Seoul National University in 2019, incorporated in
 | [**tensix-bfp-gptq**](https://github.com/XylolabsInc/tensix-bfp-gptq) | Quantize Hugging Face LLMs to Tenstorrent TT-NN's BFP4 and BFP8 formats with GPTQ | `Python` |
 | [**tensix-kernels**](https://github.com/XylolabsInc/tensix-kernels) | Device kernels for LLM inference on Tenstorrent Tensix NPUs, launched from Python through ttnn | `Python` |
 | [**tensix-runner**](https://github.com/XylolabsInc/tensix-runner) | Run Xylolabs' BFP4 and BFP8 LLM exports on Tenstorrent Tensix chips through TT-NN | `Python` |
-| [**tensix-video**](https://github.com/XylolabsInc/tensix-video) | VP9 and H.264 video decoding on Tenstorrent Tensix | `C` |
+| [**tensix-video**](https://github.com/XylolabsInc/tensix-video) | VP9 and H.264 video decoding on Tenstorrent Tensix | `C++` |
 | [**Xylolabs-Knowledge-Engine**](https://github.com/XylolabsInc/Xylolabs-Knowledge-Engine) | Unified knowledge base engine: continuously ingests Slack, Google Workspace and Notion into a searchable AI knowledge base with a Slack bot interface | `JavaScript` |
 
 <!-- REPOS_END -->
@@ -78,8 +78,8 @@ Started as signal research at Seoul National University in 2019, incorporated in
 | Metric | Value | Metric | Value |
 |--------|-------|--------|-------|
 | **Estimated LOC** | 9.6M | **Active days (1y)** | 366 |
-| **Total Commits** | 42.6K | **Avg / week (90d)** | 2.3K |
-| **Commits (30d)** | 16.6K | **Peak weekday** | Tue |
+| **Total Commits** | 42.8K | **Avg / week (90d)** | 2.3K |
+| **Commits (30d)** | 16.5K | **Peak weekday** | Tue |
 | **Contributors** | 4 | | |
 
 #### Languages
@@ -98,13 +98,13 @@ Started as signal research at Seoul National University in 2019, incorporated in
 
 ![Weekly Punch Card](assets/punchcard.svg)
 
-<sub>Peak hour: Tue 16:00 KST (747 commits).</sub>
+<sub>Peak hour: Tue 16:00 KST (721 commits).</sub>
 
 #### Contributor Insights
 
 ![Contributors](assets/contributors.svg)
 
-<sub>Last updated: 2026-12-05</sub>
+<sub>Last updated: 2026-12-06</sub>
 <!-- STATS_END -->
 
 ---
