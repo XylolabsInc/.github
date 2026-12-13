@@ -23,8 +23,8 @@
 
 ### AI Models
 
-- **On-device AI models**: anomaly models on our sensors, and speech, sound, vision and language models on the Tensix NPU in our robot development kits, not in the cloud
-- **NPU and AI model optimization**: open LLMs quantized to block floating-point (BFP4/BFP8) with GPTQ, run with our own NPU kernels and an on-device runner. Open: [quantizer](https://github.com/XylolabsInc/tensix-bfp-gptq) · [kernels](https://github.com/XylolabsInc/tensix-kernels) · [runner](https://github.com/XylolabsInc/tensix-runner)
+- **On-device AI models**: anomaly models on our sensors, and speech, sound, vision, driving and language models on edge NPUs (Tenstorrent Tensix, DEEPX DX-M1, Qualcomm QCS6490), not in the cloud
+- **NPU kernels, runtimes and quantization**: open BFP4/BFP8 GPTQ & Strata quantization, custom Tensix kernels, zero-`libdxrt` DX-M1 runtime, and reproducible on-device benchmarks. Open: [benchmarks](https://github.com/XylolabsInc/npu-benchmarks) · [tensix-kernels](https://github.com/XylolabsInc/tensix-kernels) · [tensix-runner](https://github.com/XylolabsInc/tensix-runner) · [tt-strata](https://github.com/XylolabsInc/tt-strata) · [tensix-bfp-gptq](https://github.com/XylolabsInc/tensix-bfp-gptq) · [oTensix](https://github.com/XylolabsInc/oTensix) · [tensix-video](https://github.com/XylolabsInc/tensix-video) · [dxm1-openpilot](https://github.com/XylolabsInc/dxm1-openpilot) · [dxm1-open-runtime](https://github.com/XylolabsInc/dxm1-open-runtime) · [Hugging Face](https://huggingface.co/Xylolabs)
 
 ### Platforms
 
@@ -59,15 +59,18 @@ Started as signal research at Seoul National University in 2019, incorporated in
 
 | Repository | Description | Language |
 |-----------|-------------|----------|
-| [**.github**](https://github.com/XylolabsInc/.github) |  |  |
+| [**dxm1-open-runtime**](https://github.com/XylolabsInc/dxm1-open-runtime) | Open-source zero-libdxrt DXNN v9 runtime and Linux Thunderbolt M.2 driver patches for DEEPX DX-M1 | `C++` |
+| [**dxm1-openpilot**](https://github.com/XylolabsInc/dxm1-openpilot) | commaai/openpilot models compiled for DEEPX DX-M1 NPU | `Python` |
 | [**ffmpeg**](https://github.com/XylolabsInc/ffmpeg) | FFmpeg 9.1 fork with libtensixvideo (VP9, H.264, HEVC, AV1) hardware codec support | `C` |
-| [**llama.cpp**](https://github.com/XylolabsInc/llama.cpp) | llama.cpp fork with OmniEVIE-4B multi-vector embedding support on the omnievie branch |  |
+| [**llama.cpp**](https://github.com/XylolabsInc/llama.cpp) | llama.cpp fork with OmniEVIE-4B multi-vector embedding support on the omnievie branch | `C++` |
+| [**npu-benchmarks**](https://github.com/XylolabsInc/npu-benchmarks) | On-device AI benchmarks for Tenstorrent Blackhole, DEEPX DX-M1, and Qualcomm QCS6490 |  |
 | [**omnievie-mlx**](https://github.com/XylolabsInc/omnievie-mlx) | Run Tencent's OmniEVIE-4B multi-vector retrieval model in MLX on mlx-vlm | `Python` |
 | [**oTensix**](https://github.com/XylolabsInc/oTensix) | Pull, run and serve LLMs on Tenstorrent Tensix chips with Ollama- and OpenAI-style HTTP APIs | `Swift` |
 | [**tensix-bfp-gptq**](https://github.com/XylolabsInc/tensix-bfp-gptq) | Quantize Hugging Face LLMs to Tenstorrent TT-NN's BFP4 and BFP8 formats with GPTQ | `Python` |
 | [**tensix-kernels**](https://github.com/XylolabsInc/tensix-kernels) | Device kernels for LLM inference on Tenstorrent Tensix NPUs, launched from Python through ttnn | `C++` |
 | [**tensix-runner**](https://github.com/XylolabsInc/tensix-runner) | Run Xylolabs' BFP4 and BFP8 LLM exports on Tenstorrent Tensix chips through TT-NN | `Python` |
 | [**tensix-video**](https://github.com/XylolabsInc/tensix-video) | VP9, H.264, HEVC, and AV1 video decoding and encoding on Tenstorrent Tensix | `C` |
+| [**tt-strata**](https://github.com/XylolabsInc/tt-strata) | Strata v1.2 mixed-precision quantization, zero-semaphore Tenstorrent Blackhole kernels, and 4-chip TP4+EP4 runners | `Python` |
 | [**Xylolabs-Knowledge-Engine**](https://github.com/XylolabsInc/Xylolabs-Knowledge-Engine) | Unified knowledge base engine: continuously ingests Slack, Google Workspace and Notion into a searchable AI knowledge base with a Slack bot interface | `JavaScript` |
 
 <!-- REPOS_END -->
