@@ -16,7 +16,7 @@
 
 ### AI Models
 
-- **On-device AI models**: anomaly models on our sensors, and speech, sound, vision, driving and language models on edge NPUs (Tenstorrent Tensix, DEEPX DX-M1, Qualcomm QCS6490), not in the cloud
+- **On-device AI models**: anomaly models on our sensors, and speech, sound, vision, driving and language models on edge NPUs (Tenstorrent Tensix, DEEPX, Qualcomm), not in the cloud
 - **NPU kernels, runtimes and quantization**: open BFP4/BFP8 GPTQ & Strata quantization, custom Tensix kernels, zero-`libdxrt` DEEPX NPU runtime, and reproducible on-device benchmarks. Open: [benchmarks](https://github.com/XylolabsInc/npu-benchmarks) · [tensix-kernels](https://github.com/XylolabsInc/tensix-kernels) · [tensix-runner](https://github.com/XylolabsInc/tensix-runner) · [tt-strata](https://github.com/XylolabsInc/tt-strata) · [tensix-bfp-gptq](https://github.com/XylolabsInc/tensix-bfp-gptq) · [oTensix](https://github.com/XylolabsInc/oTensix) · [tensix-video](https://github.com/XylolabsInc/tensix-video) · [dx-openpilot](https://github.com/XylolabsInc/dx-openpilot) · [dx-open-runtime](https://github.com/XylolabsInc/dx-open-runtime) · [Hugging Face](https://huggingface.co/Xylolabs)
 
 ### Platforms
@@ -57,7 +57,7 @@ Started as signal research at Seoul National University in 2019, incorporated in
 | [**dx-openpilot**](https://github.com/XylolabsInc/dx-openpilot) | commaai/openpilot models compiled for DEEPX NPUs (DX-M1 today) | `Python` |
 | [**ffmpeg**](https://github.com/XylolabsInc/ffmpeg) | FFmpeg 9.1 fork with libtensixvideo (VP9, H.264, HEVC, AV1) hardware codec support | `C` |
 | [**llama.cpp**](https://github.com/XylolabsInc/llama.cpp) | llama.cpp fork with OmniEVIE-4B multi-vector embedding support on the omnievie branch |  |
-| [**npu-benchmarks**](https://github.com/XylolabsInc/npu-benchmarks) | On-device AI benchmarks for Tenstorrent Blackhole, DEEPX DX-M1, and Qualcomm QCS6490 |  |
+| [**npu-benchmarks**](https://github.com/XylolabsInc/npu-benchmarks) | On-device AI benchmarks for Tenstorrent Blackhole, DEEPX, and Qualcomm |  |
 | [**omnievie-mlx**](https://github.com/XylolabsInc/omnievie-mlx) | Run Tencent's OmniEVIE-4B multi-vector retrieval model in MLX on mlx-vlm | `Python` |
 | [**oTensix**](https://github.com/XylolabsInc/oTensix) | Pull, run and serve LLMs on Tenstorrent Tensix chips with Ollama- and OpenAI-style HTTP APIs | `Swift` |
 | [**tensix-bfp-gptq**](https://github.com/XylolabsInc/tensix-bfp-gptq) | Quantize Hugging Face LLMs to Tenstorrent TT-NN's BFP4 and BFP8 formats with GPTQ | `Python` |
