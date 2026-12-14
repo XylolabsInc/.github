@@ -52,10 +52,11 @@ Started as signal research at Seoul National University in 2019, incorporated in
 
 | Repository | Description | Language |
 |-----------|-------------|----------|
+| [**.github**](https://github.com/XylolabsInc/.github) |  |  |
 | [**dxm1-open-runtime**](https://github.com/XylolabsInc/dxm1-open-runtime) | Open-source zero-libdxrt DXNN v9 runtime and Linux Thunderbolt M.2 driver patches for DEEPX DX-M1 | `C++` |
 | [**dxm1-openpilot**](https://github.com/XylolabsInc/dxm1-openpilot) | commaai/openpilot models compiled for DEEPX DX-M1 NPU | `Python` |
 | [**ffmpeg**](https://github.com/XylolabsInc/ffmpeg) | FFmpeg 9.1 fork with libtensixvideo (VP9, H.264, HEVC, AV1) hardware codec support | `C` |
-| [**llama.cpp**](https://github.com/XylolabsInc/llama.cpp) | llama.cpp fork with OmniEVIE-4B multi-vector embedding support on the omnievie branch | `C++` |
+| [**llama.cpp**](https://github.com/XylolabsInc/llama.cpp) | llama.cpp fork with OmniEVIE-4B multi-vector embedding support on the omnievie branch |  |
 | [**npu-benchmarks**](https://github.com/XylolabsInc/npu-benchmarks) | On-device AI benchmarks for Tenstorrent Blackhole, DEEPX DX-M1, and Qualcomm QCS6490 |  |
 | [**omnievie-mlx**](https://github.com/XylolabsInc/omnievie-mlx) | Run Tencent's OmniEVIE-4B multi-vector retrieval model in MLX on mlx-vlm | `Python` |
 | [**oTensix**](https://github.com/XylolabsInc/oTensix) | Pull, run and serve LLMs on Tenstorrent Tensix chips with Ollama- and OpenAI-style HTTP APIs | `Swift` |
@@ -74,9 +75,9 @@ Started as signal research at Seoul National University in 2019, incorporated in
 
 | Metric | Value | Metric | Value |
 |--------|-------|--------|-------|
-| **Estimated LOC** | 12.3M | **Active days (1y)** | 366 |
-| **Total Commits** | 44.7K | **Avg / week (90d)** | 2.6K |
-| **Commits (30d)** | 11.8K | **Peak weekday** | Tue |
+| **Estimated LOC** | 12.5M | **Active days (1y)** | 366 |
+| **Total Commits** | 44.9K | **Avg / week (90d)** | 1.2K |
+| **Commits (30d)** | 2.3K | **Peak weekday** | Tue |
 | **Contributors** | 4 | | |
 
 #### Languages
@@ -89,19 +90,19 @@ Started as signal research at Seoul National University in 2019, incorporated in
 
 ![Activity Heatmap](assets/heatmap.svg)
 
-<sub>Peak day: 2026-11-10 with 1633 commits.</sub>
+<sub>Peak day: 2026-11-04 with 791 commits.</sub>
 
 #### Weekly Activity Pattern
 
 ![Weekly Punch Card](assets/punchcard.svg)
 
-<sub>Peak hour: Tue 16:00 KST (786 commits).</sub>
+<sub>Peak hour: Tue 16:00 KST (627 commits).</sub>
 
 #### Contributor Insights
 
 ![Contributors](assets/contributors.svg)
 
-<sub>Last updated: 2026-12-13</sub>
+<sub>Last updated: 2026-12-14</sub>
 <!-- STATS_END -->
 
 ---
