@@ -110,3 +110,5 @@ Started as signal research at Seoul National University in 2019, incorporated in
 <div align="center">
   <a href="https://xylolabs.com/en/">xylolabs.com</a>
 </div>
+
+Copyright (c) 2026 Jiyong Youn (Xylolabs Inc.)
