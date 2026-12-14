@@ -17,7 +17,7 @@
 ### AI Models
 
 - **On-device AI models**: anomaly models on our sensors, and speech, sound, vision, driving and language models on edge NPUs (Tenstorrent Tensix, DEEPX DX-M1, Qualcomm QCS6490), not in the cloud
-- **NPU kernels, runtimes and quantization**: open BFP4/BFP8 GPTQ & Strata quantization, custom Tensix kernels, zero-`libdxrt` DX-M1 runtime, and reproducible on-device benchmarks. Open: [benchmarks](https://github.com/XylolabsInc/npu-benchmarks) · [tensix-kernels](https://github.com/XylolabsInc/tensix-kernels) · [tensix-runner](https://github.com/XylolabsInc/tensix-runner) · [tt-strata](https://github.com/XylolabsInc/tt-strata) · [tensix-bfp-gptq](https://github.com/XylolabsInc/tensix-bfp-gptq) · [oTensix](https://github.com/XylolabsInc/oTensix) · [tensix-video](https://github.com/XylolabsInc/tensix-video) · [dxm1-openpilot](https://github.com/XylolabsInc/dxm1-openpilot) · [dxm1-open-runtime](https://github.com/XylolabsInc/dxm1-open-runtime) · [Hugging Face](https://huggingface.co/Xylolabs)
+- **NPU kernels, runtimes and quantization**: open BFP4/BFP8 GPTQ & Strata quantization, custom Tensix kernels, zero-`libdxrt` DEEPX NPU runtime, and reproducible on-device benchmarks. Open: [benchmarks](https://github.com/XylolabsInc/npu-benchmarks) · [tensix-kernels](https://github.com/XylolabsInc/tensix-kernels) · [tensix-runner](https://github.com/XylolabsInc/tensix-runner) · [tt-strata](https://github.com/XylolabsInc/tt-strata) · [tensix-bfp-gptq](https://github.com/XylolabsInc/tensix-bfp-gptq) · [oTensix](https://github.com/XylolabsInc/oTensix) · [tensix-video](https://github.com/XylolabsInc/tensix-video) · [dx-openpilot](https://github.com/XylolabsInc/dx-openpilot) · [dx-open-runtime](https://github.com/XylolabsInc/dx-open-runtime) · [Hugging Face](https://huggingface.co/Xylolabs)
 
 ### Platforms
 
@@ -53,8 +53,8 @@ Started as signal research at Seoul National University in 2019, incorporated in
 | Repository | Description | Language |
 |-----------|-------------|----------|
 | [**.github**](https://github.com/XylolabsInc/.github) |  |  |
-| [**dxm1-open-runtime**](https://github.com/XylolabsInc/dxm1-open-runtime) | Open-source zero-libdxrt DXNN v9 runtime and Linux Thunderbolt M.2 driver patches for DEEPX DX-M1 | `C++` |
-| [**dxm1-openpilot**](https://github.com/XylolabsInc/dxm1-openpilot) | commaai/openpilot models compiled for DEEPX DX-M1 NPU | `Python` |
+| [**dx-open-runtime**](https://github.com/XylolabsInc/dx-open-runtime) | Open-source runtime and Linux Thunderbolt M.2 driver patches for DEEPX NPUs (DX-M1 today) | `C++` |
+| [**dx-openpilot**](https://github.com/XylolabsInc/dx-openpilot) | commaai/openpilot models compiled for DEEPX NPUs (DX-M1 today) | `Python` |
 | [**ffmpeg**](https://github.com/XylolabsInc/ffmpeg) | FFmpeg 9.1 fork with libtensixvideo (VP9, H.264, HEVC, AV1) hardware codec support | `C` |
 | [**llama.cpp**](https://github.com/XylolabsInc/llama.cpp) | llama.cpp fork with OmniEVIE-4B multi-vector embedding support on the omnievie branch |  |
 | [**npu-benchmarks**](https://github.com/XylolabsInc/npu-benchmarks) | On-device AI benchmarks for Tenstorrent Blackhole, DEEPX DX-M1, and Qualcomm QCS6490 |  |
