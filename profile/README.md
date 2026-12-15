@@ -53,19 +53,20 @@ Started as signal research at Seoul National University in 2019, incorporated in
 | Repository | Description | Language |
 |-----------|-------------|----------|
 | [**.github**](https://github.com/XylolabsInc/.github) |  |  |
-| [**dx-open-runtime**](https://github.com/XylolabsInc/dx-open-runtime) | Open-source runtime and Linux Thunderbolt M.2 driver patches for DEEPX NPUs (DX-M1 today) | `C++` |
+| [**dx-open-compiler**](https://github.com/XylolabsInc/dx-open-compiler) | Open-source ONNX-to-DXNN compiler for DEEPX NPUs, written in Rust | `Rust` |
+| [**dx-open-runtime**](https://github.com/XylolabsInc/dx-open-runtime) | Open-source runtime and Linux Thunderbolt M.2 driver patches for DEEPX NPUs | `C++` |
 | [**dx-openpilot**](https://github.com/XylolabsInc/dx-openpilot) | commaai/openpilot models compiled for DEEPX NPUs (DX-M1 today) | `Python` |
 | [**ffmpeg**](https://github.com/XylolabsInc/ffmpeg) | FFmpeg 9.1 fork with libtensixvideo (VP9, H.264, HEVC, AV1) hardware codec support | `C` |
 | [**llama.cpp**](https://github.com/XylolabsInc/llama.cpp) | llama.cpp fork with OmniEVIE-4B multi-vector embedding support on the omnievie branch |  |
-| [**npu-benchmarks**](https://github.com/XylolabsInc/npu-benchmarks) | On-device AI benchmarks for Tenstorrent Blackhole, DEEPX, and Qualcomm |  |
+| [**npu-benchmarks**](https://github.com/XylolabsInc/npu-benchmarks) | On-device AI benchmarks for Tenstorrent Blackhole, DEEPX, and Qualcomm | `Python` |
 | [**omnievie-mlx**](https://github.com/XylolabsInc/omnievie-mlx) | Run Tencent's OmniEVIE-4B multi-vector retrieval model in MLX on mlx-vlm | `Python` |
 | [**oTensix**](https://github.com/XylolabsInc/oTensix) | Pull, run and serve LLMs on Tenstorrent Tensix chips with Ollama- and OpenAI-style HTTP APIs | `Swift` |
 | [**tensix-bfp-gptq**](https://github.com/XylolabsInc/tensix-bfp-gptq) | Quantize Hugging Face LLMs to Tenstorrent TT-NN's BFP4 and BFP8 formats with GPTQ | `Python` |
 | [**tensix-kernels**](https://github.com/XylolabsInc/tensix-kernels) | Device kernels for LLM inference on Tenstorrent Tensix NPUs, launched from Python through ttnn | `C++` |
 | [**tensix-runner**](https://github.com/XylolabsInc/tensix-runner) | Run Xylolabs' BFP4 and BFP8 LLM exports on Tenstorrent Tensix chips through TT-NN | `Python` |
 | [**tensix-video**](https://github.com/XylolabsInc/tensix-video) | VP9, H.264, HEVC, and AV1 video decoding and encoding on Tenstorrent Tensix | `C` |
-| [**tt-strata**](https://github.com/XylolabsInc/tt-strata) | Strata v1.2 mixed-precision quantization, zero-semaphore Tenstorrent Blackhole kernels, and 4-chip TP4+EP4 runners | `Python` |
-| [**Xylolabs-Knowledge-Engine**](https://github.com/XylolabsInc/Xylolabs-Knowledge-Engine) | Unified knowledge base engine: continuously ingests Slack, Google Workspace and Notion into a searchable AI knowledge base with a Slack bot interface | `JavaScript` |
+| [**tt-strata**](https://github.com/XylolabsInc/tt-strata) | Strata quantization, Blackhole kernels, and multi-chip LLM runners for Tenstorrent | `Python` |
+| [**Xylolabs-Knowledge-Engine**](https://github.com/XylolabsInc/Xylolabs-Knowledge-Engine) | Ingests Slack, Google Workspace, and Notion into a searchable knowledge base with a Slack bot | `JavaScript` |
 
 <!-- REPOS_END -->
 
@@ -76,8 +77,8 @@ Started as signal research at Seoul National University in 2019, incorporated in
 | Metric | Value | Metric | Value |
 |--------|-------|--------|-------|
 | **Estimated LOC** | 12.5M | **Active days (1y)** | 366 |
-| **Total Commits** | 44.9K | **Avg / week (90d)** | 1.2K |
-| **Commits (30d)** | 2.3K | **Peak weekday** | Tue |
+| **Total Commits** | 45.1K | **Avg / week (90d)** | 1.2K |
+| **Commits (30d)** | 2.4K | **Peak weekday** | Tue |
 | **Contributors** | 4 | | |
 
 #### Languages
@@ -96,13 +97,13 @@ Started as signal research at Seoul National University in 2019, incorporated in
 
 ![Weekly Punch Card](assets/punchcard.svg)
 
-<sub>Peak hour: Tue 16:00 KST (627 commits).</sub>
+<sub>Peak hour: Tue 16:00 KST (590 commits).</sub>
 
 #### Contributor Insights
 
 ![Contributors](assets/contributors.svg)
 
-<sub>Last updated: 2026-12-14</sub>
+<sub>Last updated: 2026-12-15</sub>
 <!-- STATS_END -->
 
 ---
