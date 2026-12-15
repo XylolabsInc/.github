@@ -124,4 +124,4 @@ Independent community projects; not affiliated with, endorsed by, or sponsored b
   <a href="https://xylolabs.com/en/">xylolabs.com</a>
 </div>
 
-Copyright (c) 2026 Jiyong Youn (Xylolabs Inc.)
+Copyright (c) 2026 Jiyong Youn (hletrd), Xylolabs Inc.
