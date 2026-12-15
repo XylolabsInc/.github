@@ -112,6 +112,10 @@ Started as signal research at Seoul National University in 2019, incorporated in
 <sub>Last updated: 2026-12-15</sub>
 <!-- STATS_END -->
 
+### Trademarks
+
+Independent community projects; not affiliated with, endorsed by, or sponsored by Tenstorrent Inc., DEEPX Co., Ltd., Mobilint, Inc., or Qualcomm Incorporated. Tenstorrent, Tensix, Blackhole, Wormhole, DEEPX, DX-M1, Mobilint, ARIES, Qualcomm, Dragonwing, and Hexagon are trademarks or registered trademarks of their respective owners.
+
 ---
 
 <div align="center">
