@@ -16,8 +16,9 @@
 
 ### AI Models
 
-- **On-device AI models**: anomaly models on our sensors, and speech, sound, vision, driving and language models on edge NPUs (Tenstorrent Tensix, DEEPX, Qualcomm), not in the cloud
-- **NPU kernels, runtimes and quantization**: open BFP4/BFP8 GPTQ & Strata quantization, custom Tensix kernels, zero-`libdxrt` DEEPX NPU runtime, and reproducible on-device benchmarks. Open: [benchmarks](https://github.com/XylolabsInc/npu-benchmarks) · [tensix-kernels](https://github.com/XylolabsInc/tensix-kernels) · [tensix-runner](https://github.com/XylolabsInc/tensix-runner) · [tt-strata](https://github.com/XylolabsInc/tt-strata) · [tensix-bfp-gptq](https://github.com/XylolabsInc/tensix-bfp-gptq) · [oTensix](https://github.com/XylolabsInc/oTensix) · [tensix-video](https://github.com/XylolabsInc/tensix-video) · [dx-openpilot](https://github.com/XylolabsInc/dx-openpilot) · [dx-open-runtime](https://github.com/XylolabsInc/dx-open-runtime) · [Hugging Face](https://huggingface.co/Xylolabs)
+We build on-device anomaly models for our sensors, plus speech, sound, vision, driving, and language models for edge NPUs (Tenstorrent Tensix, DEEPX, Mobilint ARIES, Qualcomm) without cloud offload.
+
+Our open NPU stack covers BFP4/BFP8 GPTQ and Strata quantization, custom Tensix kernels, zero-vendor-library DEEPX and Mobilint ARIES drivers, runtimes, and compilers, and reproducible on-device benchmarks: [benchmarks](https://github.com/XylolabsInc/npu-benchmarks) · [tensix-kernels](https://github.com/XylolabsInc/tensix-kernels) · [tensix-runner](https://github.com/XylolabsInc/tensix-runner) · [tt-strata](https://github.com/XylolabsInc/tt-strata) · [tensix-bfp-gptq](https://github.com/XylolabsInc/tensix-bfp-gptq) · [oTensix](https://github.com/XylolabsInc/oTensix) · [tensix-video](https://github.com/XylolabsInc/tensix-video) · [dx-openpilot](https://github.com/XylolabsInc/dx-openpilot) · [dx-open-runtime](https://github.com/XylolabsInc/dx-open-runtime) · [dx-open-compiler](https://github.com/XylolabsInc/dx-open-compiler) · [aries-open-driver](https://github.com/XylolabsInc/aries-open-driver) · [aries-open-runtime](https://github.com/XylolabsInc/aries-open-runtime) · [aries-open-compiler](https://github.com/XylolabsInc/aries-open-compiler) · [Hugging Face](https://huggingface.co/Xylolabs)
 
 ### Platforms
 
@@ -30,15 +31,16 @@
 
 ### In the Field
 
-- **Ports**: STS crane condition monitoring at a Korean container terminal, in operation
-- **Power**: conveyor monitoring pilot and gas turbine predictive maintenance PoC
-- **Manufacturing**: battery fire precursor validation and shipyard equipment PoC
-- **Public**: 2026 on-device AI public service pilot with robots and drones
+| Sector | Deployment |
+|--------|------------|
+| Ports | STS crane condition monitoring at a Korean container terminal, in operation |
+| Power | Conveyor monitoring pilot and gas turbine predictive maintenance PoC |
+| Manufacturing | Battery fire precursor validation and shipyard equipment PoC |
+| Public | 2026 on-device AI public service pilot with robots and drones |
 
 ### Core Tech
 
-- **Sensor hardware**: in-house multi-sensor boards with Rust `no_std` firmware
-- **Data platform**: streams high-resolution audio and sensor data from edge devices
+In-house multi-sensor hardware boards run Rust `no_std` firmware and stream high-resolution audio and sensor telemetry from edge devices into our data platform.
 
 ### Company
 
@@ -53,6 +55,9 @@ Started as signal research at Seoul National University in 2019, incorporated in
 | Repository | Description | Language |
 |-----------|-------------|----------|
 | [**.github**](https://github.com/XylolabsInc/.github) |  |  |
+| [**aries-open-compiler**](https://github.com/XylolabsInc/aries-open-compiler) | Open-source ONNX-to-MXQ compiler (mxcc) for Mobilint ARIES (MLA100) NPUs, written in Rust | `Rust` |
+| [**aries-open-driver**](https://github.com/XylolabsInc/aries-open-driver) | Open-source Linux PCIe kernel driver for Mobilint ARIES (MLA100) NPUs | `C` |
+| [**aries-open-runtime**](https://github.com/XylolabsInc/aries-open-runtime) | Open-source Rust runtime for Mobilint ARIES (MLA100) NPUs | `Rust` |
 | [**dx-open-compiler**](https://github.com/XylolabsInc/dx-open-compiler) | Open-source ONNX-to-DXNN compiler for DEEPX NPUs, written in Rust | `Rust` |
 | [**dx-open-runtime**](https://github.com/XylolabsInc/dx-open-runtime) | Open-source runtime and Linux Thunderbolt M.2 driver patches for DEEPX NPUs | `C++` |
 | [**dx-openpilot**](https://github.com/XylolabsInc/dx-openpilot) | commaai/openpilot models compiled for DEEPX NPUs (DX-M1 today) | `Python` |
