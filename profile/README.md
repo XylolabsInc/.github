@@ -58,9 +58,11 @@ Started as signal research at Seoul National University in 2019, incorporated in
 | [**aries-open-compiler**](https://github.com/XylolabsInc/aries-open-compiler) | Open-source ONNX-to-MXQ compiler (mxcc) for Mobilint ARIES (MLA100) NPUs, written in Rust | `Rust` |
 | [**aries-open-driver**](https://github.com/XylolabsInc/aries-open-driver) | Open-source Linux PCIe kernel driver for Mobilint ARIES (MLA100) NPUs | `C` |
 | [**aries-open-runtime**](https://github.com/XylolabsInc/aries-open-runtime) | Open-source Rust runtime for Mobilint ARIES (MLA100) NPUs | `Rust` |
+| [**aries-open-suite**](https://github.com/XylolabsInc/aries-open-suite) | Open-source Linux driver, Rust runtime, and ONNX-to-MXQ compiler suite for Mobilint ARIES (MLA100) NPUs | `Makefile` |
 | [**dx-open-compiler**](https://github.com/XylolabsInc/dx-open-compiler) | Open-source ONNX-to-DXNN compiler for DEEPX NPUs, written in Rust | `Rust` |
-| [**dx-open-driver**](https://github.com/XylolabsInc/dx-open-driver) | dxm1-open: Linux DKMS driver patches for the DEEPX DX-M1 NPU over PCIe and Thunderbolt/USB4 | `C` |
-| [**dx-open-runtime**](https://github.com/XylolabsInc/dx-open-runtime) | Open-source runtime for DEEPX NPUs: runs DXNN v9 models on DX-M1 without libdxrt | `C++` |
+| [**dx-open-driver**](https://github.com/XylolabsInc/dx-open-driver) | dxm1-open: Linux DKMS driver patches for the DEEPX DX-M1 NPU over PCIe and Thunderbolt/USB4 | `Shell` |
+| [**dx-open-runtime**](https://github.com/XylolabsInc/dx-open-runtime) | Open-source Rust runtime for DEEPX NPUs: runs DXNN v9 models on DX-M1 without libdxrt | `Rust` |
+| [**dx-open-suite**](https://github.com/XylolabsInc/dx-open-suite) | Open-source Linux DKMS driver, Rust runtime, and ONNX-to-DXNN compiler suite for DEEPX DX-M1 NPUs | `Makefile` |
 | [**dx-openpilot**](https://github.com/XylolabsInc/dx-openpilot) | commaai/openpilot models compiled for DEEPX NPUs (DX-M1 today) | `Python` |
 | [**ffmpeg**](https://github.com/XylolabsInc/ffmpeg) | FFmpeg 9.1 fork with libtensixvideo (VP9, H.264, HEVC, AV1) hardware codec support | `C` |
 | [**llama.cpp**](https://github.com/XylolabsInc/llama.cpp) | llama.cpp fork with OmniEVIE-4B multi-vector embedding support on the omnievie branch |  |
@@ -83,8 +85,8 @@ Started as signal research at Seoul National University in 2019, incorporated in
 | Metric | Value | Metric | Value |
 |--------|-------|--------|-------|
 | **Estimated LOC** | 12.5M | **Active days (1y)** | 366 |
-| **Total Commits** | 45.1K | **Avg / week (90d)** | 1.2K |
-| **Commits (30d)** | 2.4K | **Peak weekday** | Tue |
+| **Total Commits** | 45.3K | **Avg / week (90d)** | 1.2K |
+| **Commits (30d)** | 2.5K | **Peak weekday** | Tue |
 | **Contributors** | 4 | | |
 
 #### Languages
@@ -103,7 +105,7 @@ Started as signal research at Seoul National University in 2019, incorporated in
 
 ![Weekly Punch Card](assets/punchcard.svg)
 
-<sub>Peak hour: Tue 16:00 KST (590 commits).</sub>
+<sub>Peak hour: Tue 16:00 KST (578 commits).</sub>
 
 #### Contributor Insights
 
