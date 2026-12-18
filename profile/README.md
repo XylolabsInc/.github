@@ -36,9 +36,9 @@ Started from signal research at Seoul National University in 2019; incorporated 
 
 | Metric | Value | Metric | Value |
 |--------|-------|--------|-------|
-| **Estimated LOC** | 12.7M | **Active days (1y)** | 366 |
-| **Total Commits** | 45.8K | **Avg / week (90d)** | 1.3K |
-| **Commits (30d)** | 2.9K | **Peak weekday** | Tue |
+| **Estimated LOC** | 12.8M | **Active days (1y)** | 366 |
+| **Total Commits** | 46.1K | **Avg / week (90d)** | 1.0K |
+| **Commits (30d)** | 3.1K | **Peak weekday** | Tue |
 | **Contributors** | 4 | | |
 
 #### Languages
@@ -51,19 +51,19 @@ Started from signal research at Seoul National University in 2019; incorporated 
 
 ![Activity Heatmap](assets/heatmap.svg)
 
-<sub>Peak day: 2026-11-04 with 791 commits.</sub>
+<sub>Peak day: 2026-11-04 with 729 commits.</sub>
 
 #### Weekly Activity Pattern
 
 ![Weekly Punch Card](assets/punchcard.svg)
 
-<sub>Peak hour: Tue 16:00 KST (575 commits).</sub>
+<sub>Peak hour: Tue 16:00 KST (576 commits).</sub>
 
 #### Contributor Insights
 
 ![Contributors](assets/contributors.svg)
 
-<sub>Last updated: 2026-12-17</sub>
+<sub>Last updated: 2026-12-18</sub>
 <!-- STATS_END -->
 
 ### Trademarks

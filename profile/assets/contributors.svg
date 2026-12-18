@@ -4,14 +4,14 @@
     
       <text x="120" y="18" text-anchor="end" fill="#c9d1d9" font-size="12" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="600">hletrd</text>
       <rect x="128" y="8" width="212" height="14" rx="3" fill="#3178c6" opacity="0.85"/>
-      <text x="346" y="16" fill="#8b949e" font-size="10" font-family="Segoe UI,Helvetica,Arial,sans-serif">45.7K commits · 12.8M net</text>
-      <text x="346" y="28" fill="#3fb950" font-size="9" font-family="Segoe UI,Helvetica,Arial,sans-serif">+14.8M</text>
-      <text x="390" y="28" fill="#f85149" font-size="9" font-family="Segoe UI,Helvetica,Arial,sans-serif">-2.0M</text>
+      <text x="346" y="16" fill="#8b949e" font-size="10" font-family="Segoe UI,Helvetica,Arial,sans-serif">46.0K commits · 12.0M net</text>
+      <text x="346" y="28" fill="#3fb950" font-size="9" font-family="Segoe UI,Helvetica,Arial,sans-serif">+13.9M</text>
+      <text x="390" y="28" fill="#f85149" font-size="9" font-family="Segoe UI,Helvetica,Arial,sans-serif">-1.9M</text>
       <text x="120" y="54" text-anchor="end" fill="#c9d1d9" font-size="12" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="600">angoang</text>
-      <rect x="128" y="44" width="24.146799781446507" height="14" rx="3" fill="#dea584" opacity="0.85"/>
-      <text x="158.1467997814465" y="52" fill="#8b949e" font-size="10" font-family="Segoe UI,Helvetica,Arial,sans-serif">93 commits · 1.5M net</text>
-      <text x="158.1467997814465" y="64" fill="#3fb950" font-size="9" font-family="Segoe UI,Helvetica,Arial,sans-serif">+1.5M</text>
-      <text x="202.1467997814465" y="64" fill="#f85149" font-size="9" font-family="Segoe UI,Helvetica,Arial,sans-serif">-8.0K</text>
+      <rect x="128" y="44" width="25.677487670360964" height="14" rx="3" fill="#dea584" opacity="0.85"/>
+      <text x="159.67748767036096" y="52" fill="#8b949e" font-size="10" font-family="Segoe UI,Helvetica,Arial,sans-serif">93 commits · 1.5M net</text>
+      <text x="159.67748767036096" y="64" fill="#3fb950" font-size="9" font-family="Segoe UI,Helvetica,Arial,sans-serif">+1.5M</text>
+      <text x="203.67748767036096" y="64" fill="#f85149" font-size="9" font-family="Segoe UI,Helvetica,Arial,sans-serif">-8.0K</text>
       <text x="120" y="90" text-anchor="end" fill="#c9d1d9" font-size="12" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="600">raysuhyunlee</text>
       <rect x="128" y="80" width="2" height="14" rx="3" fill="#00add8" opacity="0.85"/>
       <text x="136" y="88" fill="#8b949e" font-size="10" font-family="Segoe UI,Helvetica,Arial,sans-serif">18 commits · 19.8K net</text>
