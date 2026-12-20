@@ -1,10 +1,12 @@
+<!-- 자일로랩스 -->
+
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/mark_dark.png" />
     <source media="(prefers-color-scheme: light)" srcset="assets/mark_light.png" />
     <img src="assets/mark_light.png" width="80" alt="Xylolabs" />
   </picture>
-  <h1>Xylolabs Inc.</h1>
+  <h1>Xylolabs Inc. (자일로랩스)</h1>
   <p>On-device AI for industrial equipment</p>
 </div>
 
@@ -16,7 +18,7 @@ tensix-runner run exports/Qwen3-4B-Tenstorrent-Tensix/bfp4-mlp-packed "What is a
 
 Qwen3-4B decoded [44.9 tokens/s](https://github.com/XylolabsInc/npu-benchmarks/blob/main/docs/tenstorrent-blackhole.md#exact-mode-single-chip-and-two-chip-llm-and-vlm-catalog) on one Blackhole chip with BFP4 MLP weights, batch 1 and MTP off.
 
-[Hugging Face collection](https://huggingface.co/collections/Xylolabs/recent-frontier-releases-6b0445748de2afad46cab424) · [Xylolabs](https://xylolabs.com)
+[Model Zoo](https://modelzoo.xylolabs.com) · [Hugging Face](https://huggingface.co/Xylolabs) · [Recent frontier collection](https://huggingface.co/collections/Xylolabs/recent-frontier-releases-6b0445748de2afad46cab424) · [Xylolabs](https://xylolabs.com)
 
 ---
 
@@ -33,10 +35,20 @@ Started from signal research at Seoul National University in 2019; incorporated 
 
 ### Open NPU stack
 
-- Tenstorrent: [tensix-kernels](https://github.com/XylolabsInc/tensix-kernels), [tensix-runner](https://github.com/XylolabsInc/tensix-runner), [tt-strata](https://github.com/XylolabsInc/tt-strata), [tensix-bfp-gptq](https://github.com/XylolabsInc/tensix-bfp-gptq), [oTensix](https://github.com/XylolabsInc/oTensix), [tensix-video](https://github.com/XylolabsInc/tensix-video)
+20 public GitHub repositories, over 1,000 public quantized and NPU model repositories (907+ under `Xylolabs/`, 3M+ downloads), 24 `tt-model-manager` bundles, and 21 Hugging Face Kernel Hub packages, indexed at [modelzoo.xylolabs.com](https://modelzoo.xylolabs.com).
+
+- Tenstorrent: [tensix-kernels](https://github.com/XylolabsInc/tensix-kernels), [tensix-runner](https://github.com/XylolabsInc/tensix-runner), [tt-strata](https://github.com/XylolabsInc/tt-strata), [tensix-bfp-gptq](https://github.com/XylolabsInc/tensix-bfp-gptq), [oTensix](https://github.com/XylolabsInc/oTensix), [tensix-video](https://github.com/XylolabsInc/tensix-video), [ffmpeg](https://github.com/XylolabsInc/ffmpeg)
 - DEEPX: [dx-open-suite](https://github.com/XylolabsInc/dx-open-suite), [dx-open-driver](https://github.com/XylolabsInc/dx-open-driver), [dx-open-runtime](https://github.com/XylolabsInc/dx-open-runtime), [dx-open-compiler](https://github.com/XylolabsInc/dx-open-compiler), [dx-openpilot](https://github.com/XylolabsInc/dx-openpilot)
 - Mobilint ARIES: [aries-open-suite](https://github.com/XylolabsInc/aries-open-suite), [aries-open-driver](https://github.com/XylolabsInc/aries-open-driver), [aries-open-runtime](https://github.com/XylolabsInc/aries-open-runtime), [aries-open-compiler](https://github.com/XylolabsInc/aries-open-compiler)
-- Benchmarks: [npu-benchmarks](https://github.com/XylolabsInc/npu-benchmarks)
+- Benchmarks & retrieval: [npu-benchmarks](https://github.com/XylolabsInc/npu-benchmarks), [omnievie-mlx](https://github.com/XylolabsInc/omnievie-mlx), [llama.cpp](https://github.com/XylolabsInc/llama.cpp)
+
+### Hugging Face Kernel Hub
+
+Loadable through `kernels.get_kernel` (21 packages across Tenstorrent, DEEPX, and Mobilint ARIES):
+
+- Tenstorrent Tensix (13): [dense-reader](https://huggingface.co/kernels/Xylolabs/dense-reader), [fast-linear](https://huggingface.co/kernels/Xylolabs/fast-linear), [fast-rmsnorm](https://huggingface.co/kernels/Xylolabs/fast-rmsnorm), [gated-group-rmsnorm](https://huggingface.co/kernels/Xylolabs/gated-group-rmsnorm), [lm-head-topk](https://huggingface.co/kernels/Xylolabs/lm-head-topk), [moe](https://huggingface.co/kernels/Xylolabs/moe), [gated-delta](https://huggingface.co/kernels/Xylolabs/gated-delta), [attention-prep-grouped](https://huggingface.co/kernels/Xylolabs/attention-prep-grouped), [mhc](https://huggingface.co/kernels/Xylolabs/mhc), [ple](https://huggingface.co/kernels/Xylolabs/ple), [strata-moe](https://huggingface.co/kernels/Xylolabs/strata-moe), [sinkhorn-mhc](https://huggingface.co/kernels/Xylolabs/sinkhorn-mhc), [gdn-gates-sfpu](https://huggingface.co/kernels/Xylolabs/gdn-gates-sfpu)
+- DEEPX DX-M1 (4): [dx-packed-linear](https://huggingface.co/kernels/Xylolabs/dx-packed-linear), [dx-fused-ffn](https://huggingface.co/kernels/Xylolabs/dx-fused-ffn), [dx-shortconv](https://huggingface.co/kernels/Xylolabs/dx-shortconv), [dx-cnn-fused](https://huggingface.co/kernels/Xylolabs/dx-cnn-fused)
+- Mobilint ARIES (4): [aries-gemm](https://huggingface.co/kernels/Xylolabs/aries-gemm), [aries-fused-mlp](https://huggingface.co/kernels/Xylolabs/aries-fused-mlp), [aries-hadamard-quant](https://huggingface.co/kernels/Xylolabs/aries-hadamard-quant), [aries-onnx-pack](https://huggingface.co/kernels/Xylolabs/aries-onnx-pack)
 
 ### Organization Stats
 
