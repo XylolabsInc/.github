@@ -5,10 +5,18 @@
     <img src="assets/mark_light.png" width="80" alt="Xylolabs" />
   </picture>
   <h1>Xylolabs Inc.</h1>
-  <p>On-device AI models, multi-sensor boards, and robots for port cranes, power plants, and factories.</p>
-  <p><a href="https://xylolabs.com/en/">Website</a> · <a href="https://xylolabs.com/en/contact/?type=poc">PoC</a> · <a href="https://huggingface.co/Xylolabs">Hugging Face</a></p>
-  <p>Our <a href="https://huggingface.co/Xylolabs">Hugging Face</a> quantizations are a side project, separate from our commercial work.</p>
+  <p>On-device AI for industrial equipment</p>
 </div>
+
+We build on-device AI, sensor boards, and robots for industrial equipment. Try the open NPU stack with Qwen3-4B after [installing tensix-runner and downloading the export](https://github.com/XylolabsInc/tensix-runner#quick-start).
+
+```sh
+tensix-runner run exports/Qwen3-4B-Tenstorrent-Tensix/bfp4-mlp-packed "What is a container crane?"
+```
+
+Qwen3-4B decoded [44.9 tokens/s](https://github.com/XylolabsInc/npu-benchmarks/blob/main/docs/tenstorrent-blackhole.md#exact-mode-single-chip-and-two-chip-llm-and-vlm-catalog) on one Blackhole chip with BFP4 MLP weights, batch 1 and MTP off.
+
+[Hugging Face collection](https://huggingface.co/collections/Xylolabs/recent-frontier-releases-6b0445748de2afad46cab424) · [Xylolabs](https://xylolabs.com)
 
 ---
 
