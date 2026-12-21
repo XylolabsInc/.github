@@ -35,7 +35,7 @@ Started from signal research at Seoul National University in 2019; incorporated 
 
 ### Open NPU stack
 
-20 public GitHub repositories, over 1,000 public quantized and NPU model repositories (907+ under `Xylolabs/`, 3M+ downloads), 24 `tt-model-manager` bundles, and 21 Hugging Face Kernel Hub packages, indexed at [modelzoo.xylolabs.com](https://modelzoo.xylolabs.com).
+20 public GitHub repositories, over 1,000 public quantized and NPU model repositories (907+ under `Xylolabs/`, 3M+ downloads), 24 `tt-model-manager` bundles, and 23 Hugging Face Kernel Hub packages, indexed at [modelzoo.xylolabs.com](https://modelzoo.xylolabs.com).
 
 - Tenstorrent: [tensix-kernels](https://github.com/XylolabsInc/tensix-kernels), [tensix-runner](https://github.com/XylolabsInc/tensix-runner), [tt-strata](https://github.com/XylolabsInc/tt-strata), [tensix-bfp-gptq](https://github.com/XylolabsInc/tensix-bfp-gptq), [oTensix](https://github.com/XylolabsInc/oTensix), [tensix-video](https://github.com/XylolabsInc/tensix-video), [ffmpeg](https://github.com/XylolabsInc/ffmpeg)
 - DEEPX: [dx-open-suite](https://github.com/XylolabsInc/dx-open-suite), [dx-open-driver](https://github.com/XylolabsInc/dx-open-driver), [dx-open-runtime](https://github.com/XylolabsInc/dx-open-runtime), [dx-open-compiler](https://github.com/XylolabsInc/dx-open-compiler), [dx-openpilot](https://github.com/XylolabsInc/dx-openpilot)
@@ -44,11 +44,11 @@ Started from signal research at Seoul National University in 2019; incorporated 
 
 ### Hugging Face Kernel Hub
 
-Loadable through `kernels.get_kernel` (21 packages across Tenstorrent, DEEPX, and Mobilint ARIES):
+Loadable through `kernels.get_kernel` (23 packages across Tenstorrent, DEEPX, and Mobilint ARIES):
 
 - Tenstorrent Tensix (13): [dense-reader-Tenstorrent-Tensix](https://huggingface.co/kernels/Xylolabs/dense-reader-Tenstorrent-Tensix), [fast-linear-Tenstorrent-Tensix](https://huggingface.co/kernels/Xylolabs/fast-linear-Tenstorrent-Tensix), [fast-rmsnorm-Tenstorrent-Tensix](https://huggingface.co/kernels/Xylolabs/fast-rmsnorm-Tenstorrent-Tensix), [gated-group-rmsnorm-Tenstorrent-Tensix](https://huggingface.co/kernels/Xylolabs/gated-group-rmsnorm-Tenstorrent-Tensix), [lm-head-topk-Tenstorrent-Tensix](https://huggingface.co/kernels/Xylolabs/lm-head-topk-Tenstorrent-Tensix), [moe-Tenstorrent-Tensix](https://huggingface.co/kernels/Xylolabs/moe-Tenstorrent-Tensix), [gated-delta-Tenstorrent-Tensix](https://huggingface.co/kernels/Xylolabs/gated-delta-Tenstorrent-Tensix), [attention-prep-grouped-Tenstorrent-Tensix](https://huggingface.co/kernels/Xylolabs/attention-prep-grouped-Tenstorrent-Tensix), [mhc-Tenstorrent-Tensix](https://huggingface.co/kernels/Xylolabs/mhc-Tenstorrent-Tensix), [ple-Tenstorrent-Tensix](https://huggingface.co/kernels/Xylolabs/ple-Tenstorrent-Tensix), [strata-moe-Tenstorrent-Tensix](https://huggingface.co/kernels/Xylolabs/strata-moe-Tenstorrent-Tensix), [sinkhorn-mhc-Tenstorrent-Tensix](https://huggingface.co/kernels/Xylolabs/sinkhorn-mhc-Tenstorrent-Tensix), [gdn-gates-sfpu-Tenstorrent-Tensix](https://huggingface.co/kernels/Xylolabs/gdn-gates-sfpu-Tenstorrent-Tensix)
-- DEEPX DX-M1 (4): [dx-packed-linear](https://huggingface.co/kernels/Xylolabs/dx-packed-linear), [dx-fused-ffn](https://huggingface.co/kernels/Xylolabs/dx-fused-ffn), [dx-shortconv](https://huggingface.co/kernels/Xylolabs/dx-shortconv), [dx-cnn-fused](https://huggingface.co/kernels/Xylolabs/dx-cnn-fused)
-- Mobilint ARIES (4): [aries-gemm](https://huggingface.co/kernels/Xylolabs/aries-gemm), [aries-fused-mlp](https://huggingface.co/kernels/Xylolabs/aries-fused-mlp), [aries-hadamard-quant](https://huggingface.co/kernels/Xylolabs/aries-hadamard-quant), [aries-onnx-pack](https://huggingface.co/kernels/Xylolabs/aries-onnx-pack)
+- DEEPX DX-M1 (5): [packed-linear-DEEPX](https://huggingface.co/kernels/Xylolabs/packed-linear-DEEPX), [fused-ffn-DEEPX](https://huggingface.co/kernels/Xylolabs/fused-ffn-DEEPX), [shortconv-DEEPX](https://huggingface.co/kernels/Xylolabs/shortconv-DEEPX), [cnn-fused-DEEPX](https://huggingface.co/kernels/Xylolabs/cnn-fused-DEEPX), [host-simd-DEEPX](https://huggingface.co/kernels/Xylolabs/host-simd-DEEPX)
+- Mobilint ARIES (5): [gemm-Mobilint-ARIES](https://huggingface.co/kernels/Xylolabs/gemm-Mobilint-ARIES), [fused-mlp-Mobilint-ARIES](https://huggingface.co/kernels/Xylolabs/fused-mlp-Mobilint-ARIES), [hadamard-quant-Mobilint-ARIES](https://huggingface.co/kernels/Xylolabs/hadamard-quant-Mobilint-ARIES), [onnx-pack-Mobilint-ARIES](https://huggingface.co/kernels/Xylolabs/onnx-pack-Mobilint-ARIES), [host-simd-Mobilint-ARIES](https://huggingface.co/kernels/Xylolabs/host-simd-Mobilint-ARIES)
 
 ### Organization Stats
 
