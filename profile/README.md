@@ -10,7 +10,7 @@
   <p>On-device AI for industrial equipment</p>
 </div>
 
-We build on-device AI, sensor boards, and robots for industrial equipment. Try the open NPU stack with Qwen3-4B after [installing tensix-runner and downloading the export](https://github.com/XylolabsInc/tensix-runner#quick-start).
+We build on-device AI, sensor boards, and robots for industrial equipment. Try the open NPU stack with Qwen3-4B after [installing tensix-runner and downloading the export](https://github.com/XylolabsInc/tensix-runner#quickstart-for-agents).
 
 ```sh
 tensix-runner run exports/Qwen3-4B-Tenstorrent-Tensix/bfp4-mlp-packed "What is a container crane?"
