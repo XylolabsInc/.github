@@ -56,9 +56,9 @@ Loadable through `kernels.get_kernel` (23 packages across Tenstorrent, DEEPX, an
 
 | Metric | Value | Metric | Value |
 |--------|-------|--------|-------|
-| **Estimated LOC** | 12.8M | **Active days (1y)** | 366 |
-| **Total Commits** | 47.5K | **Avg / week (90d)** | 1.3K |
-| **Commits (30d)** | 4.2K | **Peak weekday** | Tue |
+| **Estimated LOC** | 12.9M | **Active days (1y)** | 366 |
+| **Total Commits** | 48.5K | **Avg / week (90d)** | 1.4K |
+| **Commits (30d)** | 5.3K | **Peak weekday** | Tue |
 | **Contributors** | 4 | | |
 
 #### Languages
@@ -71,19 +71,19 @@ Loadable through `kernels.get_kernel` (23 packages across Tenstorrent, DEEPX, an
 
 ![Activity Heatmap](assets/heatmap.svg)
 
-<sub>Peak day: 2026-11-04 with 791 commits.</sub>
+<sub>Peak day: 2026-12-21 with 1025 commits.</sub>
 
 #### Weekly Activity Pattern
 
 ![Weekly Punch Card](assets/punchcard.svg)
 
-<sub>Peak hour: Tue 16:00 KST (610 commits).</sub>
+<sub>Peak hour: Tue 16:00 KST (589 commits).</sub>
 
 #### Contributor Insights
 
 ![Contributors](assets/contributors.svg)
 
-<sub>Last updated: 2026-12-21</sub>
+<sub>Last updated: 2026-12-22</sub>
 <!-- STATS_END -->
 
 ### Trademarks
