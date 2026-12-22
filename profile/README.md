@@ -18,9 +18,9 @@ We build on-device AI, sensor boards, and robots for industrial equipment, and a
 
 ### NPU stack
 
-[xyloNPU](https://github.com/XylolabsInc/xyloNPU) is one text-generation runtime with backends for four NPUs. It has a Rust scheduler, a CLI, a Python API and a local chat completions server, and it picks the backend from the suffix of the Hugging Face repo name.
+[xyloNPU](https://github.com/XylolabsInc/xyloNPU) is one text-generation runtime with backends for DEEPX DX-M1, Mobilint ARIES, Tenstorrent Tensix and QCS6490 DragonWing. It has a Rust scheduler, a CLI, a Python API and a local chat completions server, and it picks the backend from the suffix of the Hugging Face repo name.
 
-In v0.1.0 only the Tensix backend opens a card, one chip at a time. ARIES can run on a host simulator (a build option), and DX-M1 and QCS6490 have a mock mode. To run a model on those three chips today, start with the repo in the table.
+In v0.1.0 only the Tensix backend opens a card, one chip at a time. ARIES can run on a host simulator (a build option), and DX-M1 and QCS6490 have a mock mode. To run a model on those chips today, start with the repo in the table.
 
 | Chip | Start with | Parts |
 |---|---|---|
@@ -39,7 +39,7 @@ xylo-npu run fixture/tiny-DEEPX "Hello" --mock   # prints: mock dx-m1
 ```
 
 - [tinygrad-xyloNPU](https://github.com/XylolabsInc/tinygrad-xyloNPU) adds DX-M1 and ARIES backends to tinygrad 0.14.0. They run static W8 projections, on the host simulators by default.
-- [npu-benchmarks](https://github.com/XylolabsInc/npu-benchmarks) has our speed, power and accuracy measurements for all four chips.
+- [npu-benchmarks](https://github.com/XylolabsInc/npu-benchmarks) has our speed, power and accuracy measurements for these chips.
 - [dx-openpilot](https://github.com/XylolabsInc/dx-openpilot) builds openpilot's driving and driver-monitoring models for the DX-M1.
 - [tensix-video](https://github.com/XylolabsInc/tensix-video) decodes and encodes VP9, H.264, HEVC and AV1 on Tensix.
 - Also here: [omnievie-mlx](https://github.com/XylolabsInc/omnievie-mlx) (OmniEVIE-4B retrieval on Apple Silicon), and our forks of [llama.cpp](https://github.com/XylolabsInc/llama.cpp) (OmniEVIE-4B embeddings) and [ffmpeg](https://github.com/XylolabsInc/ffmpeg) (Tensix video codecs).
