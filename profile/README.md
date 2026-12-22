@@ -10,17 +10,52 @@
   <p>On-device AI for industrial equipment</p>
 </div>
 
-We build on-device AI, sensor boards, and robots for industrial equipment. Try the open NPU stack with Qwen3-4B after [installing tensix-runner and downloading the export](https://github.com/XylolabsInc/tensix-runner#quickstart-for-agents).
-
-```sh
-tensix-runner run exports/Qwen3-4B-Tenstorrent-Tensix/bfp4-mlp-packed "What is a container crane?"
-```
-
-Qwen3-4B decoded [44.9 tokens/s](https://github.com/XylolabsInc/npu-benchmarks/blob/main/docs/tenstorrent-blackhole.md#exact-mode-single-chip-and-two-chip-llm-and-vlm-catalog) on one Blackhole chip with BFP4 MLP weights, batch 1 and MTP off.
+We build on-device AI, sensor boards, and robots for industrial equipment, and an open software stack for NPUs.
 
 [Model Zoo](https://modelzoo.xylolabs.com) · [Hugging Face](https://huggingface.co/Xylolabs) · [Recent frontier collection](https://huggingface.co/collections/Xylolabs/recent-frontier-releases-6b0445748de2afad46cab424) · [Xylolabs](https://xylolabs.com)
 
 ---
+
+### NPU stack
+
+[xyloNPU](https://github.com/XylolabsInc/xyloNPU) is one text-generation runtime with backends for four NPUs. It has a Rust scheduler, a CLI, a Python API and a local chat completions server, and it picks the backend from the suffix of the Hugging Face repo name.
+
+In v0.1.0 only the Tensix backend opens a card, one chip at a time. ARIES can run on a host simulator (a build option), and DX-M1 and QCS6490 have a mock mode. To run a model on those three chips today, start with the repo in the table.
+
+| Chip | Start with | Parts |
+|---|---|---|
+| DEEPX DX-M1 | [dx-open-suite](https://github.com/XylolabsInc/dx-open-suite), which installs the driver, runtime and compiler together | [dx-open-driver](https://github.com/XylolabsInc/dx-open-driver), [dx-open-runtime](https://github.com/XylolabsInc/dx-open-runtime), [dx-open-compiler](https://github.com/XylolabsInc/dx-open-compiler) |
+| Mobilint ARIES (MLA100) | [aries-open-suite](https://github.com/XylolabsInc/aries-open-suite), which installs the driver, runtime and compiler together | [aries-open-driver](https://github.com/XylolabsInc/aries-open-driver), [aries-open-runtime](https://github.com/XylolabsInc/aries-open-runtime), [aries-open-compiler](https://github.com/XylolabsInc/aries-open-compiler) |
+| Tenstorrent Tensix | [oTensix](https://github.com/XylolabsInc/oTensix), a model server with Ollama- and OpenAI-style APIs | [tensix-runner](https://github.com/XylolabsInc/tensix-runner) (CLI, and the worker xyloNPU uses), [tensix-kernels](https://github.com/XylolabsInc/tensix-kernels), [tensix-bfp-gptq](https://github.com/XylolabsInc/tensix-bfp-gptq) (quantizer), [tt-strata](https://github.com/XylolabsInc/tt-strata) (mostly 100B+ MoE models on a TT-QuietBox 2) |
+| QCS6490 DragonWing | A [QC model repo](https://huggingface.co/collections/Xylolabs/qc-npu-6b20b3ad5ccd0c43fe27dd87); each one includes its run script | QNN context binaries for the Qualcomm Hexagon NPU |
+
+Try xyloNPU without a card or a model download. You need Python 3.14, Rust 1.85 or newer, and uv:
+
+```sh
+git clone --branch v0.1.0 --depth 1 https://github.com/XylolabsInc/xyloNPU.git && cd xyloNPU
+uv venv --python 3.14 && . .venv/bin/activate
+uv pip install .
+xylo-npu run fixture/tiny-DEEPX "Hello" --mock   # prints: mock dx-m1
+```
+
+- [tinygrad-xyloNPU](https://github.com/XylolabsInc/tinygrad-xyloNPU) adds DX-M1 and ARIES backends to tinygrad 0.14.0. They run static W8 projections, on the host simulators by default.
+- [npu-benchmarks](https://github.com/XylolabsInc/npu-benchmarks) has our speed, power and accuracy measurements for all four chips.
+- [dx-openpilot](https://github.com/XylolabsInc/dx-openpilot) builds openpilot's driving and driver-monitoring models for the DX-M1.
+- [tensix-video](https://github.com/XylolabsInc/tensix-video) decodes and encodes VP9, H.264, HEVC and AV1 on Tensix.
+- Also here: [omnievie-mlx](https://github.com/XylolabsInc/omnievie-mlx) (OmniEVIE-4B retrieval on Apple Silicon), and our forks of [llama.cpp](https://github.com/XylolabsInc/llama.cpp) (OmniEVIE-4B embeddings) and [ffmpeg](https://github.com/XylolabsInc/ffmpeg) (Tensix video codecs).
+
+Our own repos are Apache-2.0, except the two Linux drivers (GPL-2.0). The forks keep their upstream licenses. Over 1,100 quantized and NPU model repos are on [Hugging Face](https://huggingface.co/Xylolabs).
+
+<details>
+<summary><strong>Hugging Face Kernel Hub packages</strong></summary>
+
+Loadable through `kernels.get_kernel` (23 packages across Tenstorrent, DEEPX, and Mobilint ARIES):
+
+- Tenstorrent Tensix (13): [dense-reader-Tenstorrent-Tensix](https://huggingface.co/kernels/Xylolabs/dense-reader-Tenstorrent-Tensix), [fast-linear-Tenstorrent-Tensix](https://huggingface.co/kernels/Xylolabs/fast-linear-Tenstorrent-Tensix), [fast-rmsnorm-Tenstorrent-Tensix](https://huggingface.co/kernels/Xylolabs/fast-rmsnorm-Tenstorrent-Tensix), [gated-group-rmsnorm-Tenstorrent-Tensix](https://huggingface.co/kernels/Xylolabs/gated-group-rmsnorm-Tenstorrent-Tensix), [lm-head-topk-Tenstorrent-Tensix](https://huggingface.co/kernels/Xylolabs/lm-head-topk-Tenstorrent-Tensix), [moe-Tenstorrent-Tensix](https://huggingface.co/kernels/Xylolabs/moe-Tenstorrent-Tensix), [gated-delta-Tenstorrent-Tensix](https://huggingface.co/kernels/Xylolabs/gated-delta-Tenstorrent-Tensix), [attention-prep-grouped-Tenstorrent-Tensix](https://huggingface.co/kernels/Xylolabs/attention-prep-grouped-Tenstorrent-Tensix), [mhc-Tenstorrent-Tensix](https://huggingface.co/kernels/Xylolabs/mhc-Tenstorrent-Tensix), [ple-Tenstorrent-Tensix](https://huggingface.co/kernels/Xylolabs/ple-Tenstorrent-Tensix), [strata-moe-Tenstorrent-Tensix](https://huggingface.co/kernels/Xylolabs/strata-moe-Tenstorrent-Tensix), [sinkhorn-mhc-Tenstorrent-Tensix](https://huggingface.co/kernels/Xylolabs/sinkhorn-mhc-Tenstorrent-Tensix), [gdn-gates-sfpu-Tenstorrent-Tensix](https://huggingface.co/kernels/Xylolabs/gdn-gates-sfpu-Tenstorrent-Tensix)
+- DEEPX DX-M1 (5): [packed-linear-DEEPX](https://huggingface.co/kernels/Xylolabs/packed-linear-DEEPX), [fused-ffn-DEEPX](https://huggingface.co/kernels/Xylolabs/fused-ffn-DEEPX), [shortconv-DEEPX](https://huggingface.co/kernels/Xylolabs/shortconv-DEEPX), [cnn-fused-DEEPX](https://huggingface.co/kernels/Xylolabs/cnn-fused-DEEPX), [host-simd-DEEPX](https://huggingface.co/kernels/Xylolabs/host-simd-DEEPX)
+- Mobilint ARIES (5): [gemm-Mobilint-ARIES](https://huggingface.co/kernels/Xylolabs/gemm-Mobilint-ARIES), [fused-mlp-Mobilint-ARIES](https://huggingface.co/kernels/Xylolabs/fused-mlp-Mobilint-ARIES), [hadamard-quant-Mobilint-ARIES](https://huggingface.co/kernels/Xylolabs/hadamard-quant-Mobilint-ARIES), [onnx-pack-Mobilint-ARIES](https://huggingface.co/kernels/Xylolabs/onnx-pack-Mobilint-ARIES), [host-simd-Mobilint-ARIES](https://huggingface.co/kernels/Xylolabs/host-simd-Mobilint-ARIES)
+
+</details>
 
 ### What we build
 
@@ -32,23 +67,6 @@ Started from signal research at Seoul National University in 2019; incorporated 
 | [Battery Early Warning](https://xylolabs.com/en/solutions/battery-early-warning/) | Acoustic detection of thermal-runaway precursors in AGV, AMR, and ESS packs |
 | [Autonomy & Robotics](https://xylolabs.com/en/solutions/robotics/) | On-device AI for patrol robots, drones, VLA manipulation, and crane automation |
 | [NPU Model Optimization](https://xylolabs.com/en/solutions/npu-model-optimization/) | Quantization, kernels, drivers, runtimes, and compilers for edge NPUs |
-
-### Open NPU stack
-
-20 public GitHub repositories, over 1,000 public quantized and NPU model repositories (907+ under `Xylolabs/`, 3M+ downloads), 24 `tt-model-manager` bundles, and 23 Hugging Face Kernel Hub packages, indexed at [modelzoo.xylolabs.com](https://modelzoo.xylolabs.com).
-
-- Tenstorrent: [tensix-kernels](https://github.com/XylolabsInc/tensix-kernels), [tensix-runner](https://github.com/XylolabsInc/tensix-runner), [tt-strata](https://github.com/XylolabsInc/tt-strata), [tensix-bfp-gptq](https://github.com/XylolabsInc/tensix-bfp-gptq), [oTensix](https://github.com/XylolabsInc/oTensix), [tensix-video](https://github.com/XylolabsInc/tensix-video), [ffmpeg](https://github.com/XylolabsInc/ffmpeg)
-- DEEPX: [dx-open-suite](https://github.com/XylolabsInc/dx-open-suite), [dx-open-driver](https://github.com/XylolabsInc/dx-open-driver), [dx-open-runtime](https://github.com/XylolabsInc/dx-open-runtime), [dx-open-compiler](https://github.com/XylolabsInc/dx-open-compiler), [dx-openpilot](https://github.com/XylolabsInc/dx-openpilot)
-- Mobilint ARIES: [aries-open-suite](https://github.com/XylolabsInc/aries-open-suite), [aries-open-driver](https://github.com/XylolabsInc/aries-open-driver), [aries-open-runtime](https://github.com/XylolabsInc/aries-open-runtime), [aries-open-compiler](https://github.com/XylolabsInc/aries-open-compiler)
-- Benchmarks & retrieval: [npu-benchmarks](https://github.com/XylolabsInc/npu-benchmarks), [omnievie-mlx](https://github.com/XylolabsInc/omnievie-mlx), [llama.cpp](https://github.com/XylolabsInc/llama.cpp)
-
-### Hugging Face Kernel Hub
-
-Loadable through `kernels.get_kernel` (23 packages across Tenstorrent, DEEPX, and Mobilint ARIES):
-
-- Tenstorrent Tensix (13): [dense-reader-Tenstorrent-Tensix](https://huggingface.co/kernels/Xylolabs/dense-reader-Tenstorrent-Tensix), [fast-linear-Tenstorrent-Tensix](https://huggingface.co/kernels/Xylolabs/fast-linear-Tenstorrent-Tensix), [fast-rmsnorm-Tenstorrent-Tensix](https://huggingface.co/kernels/Xylolabs/fast-rmsnorm-Tenstorrent-Tensix), [gated-group-rmsnorm-Tenstorrent-Tensix](https://huggingface.co/kernels/Xylolabs/gated-group-rmsnorm-Tenstorrent-Tensix), [lm-head-topk-Tenstorrent-Tensix](https://huggingface.co/kernels/Xylolabs/lm-head-topk-Tenstorrent-Tensix), [moe-Tenstorrent-Tensix](https://huggingface.co/kernels/Xylolabs/moe-Tenstorrent-Tensix), [gated-delta-Tenstorrent-Tensix](https://huggingface.co/kernels/Xylolabs/gated-delta-Tenstorrent-Tensix), [attention-prep-grouped-Tenstorrent-Tensix](https://huggingface.co/kernels/Xylolabs/attention-prep-grouped-Tenstorrent-Tensix), [mhc-Tenstorrent-Tensix](https://huggingface.co/kernels/Xylolabs/mhc-Tenstorrent-Tensix), [ple-Tenstorrent-Tensix](https://huggingface.co/kernels/Xylolabs/ple-Tenstorrent-Tensix), [strata-moe-Tenstorrent-Tensix](https://huggingface.co/kernels/Xylolabs/strata-moe-Tenstorrent-Tensix), [sinkhorn-mhc-Tenstorrent-Tensix](https://huggingface.co/kernels/Xylolabs/sinkhorn-mhc-Tenstorrent-Tensix), [gdn-gates-sfpu-Tenstorrent-Tensix](https://huggingface.co/kernels/Xylolabs/gdn-gates-sfpu-Tenstorrent-Tensix)
-- DEEPX DX-M1 (5): [packed-linear-DEEPX](https://huggingface.co/kernels/Xylolabs/packed-linear-DEEPX), [fused-ffn-DEEPX](https://huggingface.co/kernels/Xylolabs/fused-ffn-DEEPX), [shortconv-DEEPX](https://huggingface.co/kernels/Xylolabs/shortconv-DEEPX), [cnn-fused-DEEPX](https://huggingface.co/kernels/Xylolabs/cnn-fused-DEEPX), [host-simd-DEEPX](https://huggingface.co/kernels/Xylolabs/host-simd-DEEPX)
-- Mobilint ARIES (5): [gemm-Mobilint-ARIES](https://huggingface.co/kernels/Xylolabs/gemm-Mobilint-ARIES), [fused-mlp-Mobilint-ARIES](https://huggingface.co/kernels/Xylolabs/fused-mlp-Mobilint-ARIES), [hadamard-quant-Mobilint-ARIES](https://huggingface.co/kernels/Xylolabs/hadamard-quant-Mobilint-ARIES), [onnx-pack-Mobilint-ARIES](https://huggingface.co/kernels/Xylolabs/onnx-pack-Mobilint-ARIES), [host-simd-Mobilint-ARIES](https://huggingface.co/kernels/Xylolabs/host-simd-Mobilint-ARIES)
 
 ### Organization Stats
 
