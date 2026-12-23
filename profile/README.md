@@ -20,7 +20,7 @@ We build on-device AI, sensor boards, and robots for industrial equipment, and a
 
 [xyloNPU](https://github.com/XylolabsInc/xyloNPU) is one text-generation runtime with backends for DEEPX DX-M1, Mobilint ARIES, Tenstorrent Tensix and QCS6490 DragonWing. It has a Rust scheduler, a CLI, a Python API and a local chat completions server, and it picks the backend from the suffix of the Hugging Face repo name.
 
-In v0.1.0 only the Tensix backend opens a card, one chip at a time. ARIES can run on a host simulator (a build option), and DX-M1 and QCS6490 have a mock mode. To run a model on those chips today, start with the repo in the table.
+It runs whole models on Tenstorrent, MLA100 and DX-M1 cards, one card at a time; QCS6490 has only a mock mode so far. For the tools of one chip, start with its repo in the table.
 
 | Chip | Start with | Parts |
 |---|---|---|
@@ -32,7 +32,7 @@ In v0.1.0 only the Tensix backend opens a card, one chip at a time. ARIES can ru
 Try xyloNPU without a card or a model download. You need Python 3.14, Rust 1.85 or newer, and uv:
 
 ```sh
-git clone --branch v0.1.0 --depth 1 https://github.com/XylolabsInc/xyloNPU.git && cd xyloNPU
+git clone --branch v0.2.0 --depth 1 https://github.com/XylolabsInc/xyloNPU.git && cd xyloNPU
 uv venv --python 3.14 && . .venv/bin/activate
 uv pip install .
 xylo-npu run fixture/tiny-DEEPX "Hello" --mock   # prints: mock dx-m1
