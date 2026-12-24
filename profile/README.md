@@ -32,7 +32,7 @@ It runs whole models on Tenstorrent, MLA100 and DX-M1 cards, one card at a time;
 Try xyloNPU without a card or a model download. You need Python 3.14, Rust 1.85 or newer, and uv:
 
 ```sh
-git clone --branch v0.2.0 --depth 1 https://github.com/XylolabsInc/xyloNPU.git && cd xyloNPU
+git clone --branch v0.2.2 --depth 1 https://github.com/XylolabsInc/xyloNPU.git && cd xyloNPU
 uv venv --python 3.14 && . .venv/bin/activate
 uv pip install .
 xylo-npu run fixture/tiny-DEEPX "Hello" --mock   # prints: mock dx-m1
