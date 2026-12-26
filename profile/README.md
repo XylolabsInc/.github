@@ -28,6 +28,7 @@ It runs whole models on Tenstorrent, MLA100 and DX-M1 cards, one card at a time;
 | Mobilint ARIES (MLA100) | [aries-open-suite](https://github.com/XylolabsInc/aries-open-suite), which installs the driver, runtime and compiler together | [aries-open-driver](https://github.com/XylolabsInc/aries-open-driver), [aries-open-runtime](https://github.com/XylolabsInc/aries-open-runtime), [aries-open-compiler](https://github.com/XylolabsInc/aries-open-compiler) |
 | Tenstorrent Tensix | [oTensix](https://github.com/XylolabsInc/oTensix), a model server with Ollama- and OpenAI-style APIs | [tensix-runner](https://github.com/XylolabsInc/tensix-runner) (CLI, and the worker xyloNPU uses), [tensix-kernels](https://github.com/XylolabsInc/tensix-kernels), [tensix-bfp-gptq](https://github.com/XylolabsInc/tensix-bfp-gptq) (quantizer), [tt-strata](https://github.com/XylolabsInc/tt-strata) (mostly 100B+ MoE models on a TT-QuietBox 2) |
 | QCS6490 DragonWing | A [QC model repo](https://huggingface.co/collections/Xylolabs/qc-npu-6b20b3ad5ccd0c43fe27dd87); each one includes its run script | QNN context binaries for the Qualcomm Hexagon NPU |
+| Apple Neural Engine | [Core ML collection](https://huggingface.co/collections/Xylolabs/core-ml-6b2de88f42edd3aa7ca91c85) | Core ML packages with a run script in each model repo |
 
 Try xyloNPU without a card or a model download. You need Python 3.14, Rust 1.85 or newer, and uv:
 
@@ -107,5 +108,6 @@ Started from signal research at Seoul National University in 2019; incorporated 
 ### Trademarks
 
 Independent community projects; not affiliated with, endorsed by, or sponsored by Tenstorrent Inc., DEEPX Co., Ltd., Mobilint, Inc., or Qualcomm Incorporated. Tenstorrent, Tensix, Blackhole, Wormhole, DEEPX, DX-M1, Mobilint, ARIES, Qualcomm, Dragonwing, and Hexagon are trademarks or registered trademarks of their respective owners.
+Apple and Core ML are trademarks of Apple Inc.
 
 Copyright (c) 2026 Jiyong Youn (hletrd), Xylolabs Inc.
