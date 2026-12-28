@@ -44,6 +44,7 @@ xylo-npu run fixture/tiny-DEEPX "Hello" --mock   # prints: mock dx-m1
 - [npu-benchmarks](https://github.com/XylolabsInc/npu-benchmarks) has our speed, power and accuracy measurements for these chips.
 - [dx-openpilot](https://github.com/XylolabsInc/dx-openpilot) builds openpilot's driving and driver-monitoring models for the DX-M1.
 - [tensix-video](https://github.com/XylolabsInc/tensix-video) decodes and encodes VP9, H.264, HEVC and AV1 on Tensix.
+- [pcie-usb-open-driver](https://github.com/XylolabsInc/pcie-usb-open-driver) lets a program on Linux or macOS use a PCIe card in an ASM2464PD dock over USB 3 (GPL-2.0).
 - Also here: [omnievie-mlx](https://github.com/XylolabsInc/omnievie-mlx) (OmniEVIE-4B retrieval on Apple Silicon), and our forks of [llama.cpp](https://github.com/XylolabsInc/llama.cpp) (OmniEVIE-4B embeddings) and [ffmpeg](https://github.com/XylolabsInc/ffmpeg) (Tensix video codecs).
 
 Our own repos are Apache-2.0, except the three Linux drivers (GPL-2.0). The forks keep their upstream licenses. Over 1,100 quantized and NPU model repos are on [Hugging Face](https://huggingface.co/Xylolabs).
