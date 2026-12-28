@@ -46,7 +46,7 @@ xylo-npu run fixture/tiny-DEEPX "Hello" --mock   # prints: mock dx-m1
 - [tensix-video](https://github.com/XylolabsInc/tensix-video) decodes and encodes VP9, H.264, HEVC and AV1 on Tensix.
 - Also here: [omnievie-mlx](https://github.com/XylolabsInc/omnievie-mlx) (OmniEVIE-4B retrieval on Apple Silicon), and our forks of [llama.cpp](https://github.com/XylolabsInc/llama.cpp) (OmniEVIE-4B embeddings) and [ffmpeg](https://github.com/XylolabsInc/ffmpeg) (Tensix video codecs).
 
-Our own repos are Apache-2.0, except the two Linux drivers (GPL-2.0). The forks keep their upstream licenses. Over 1,100 quantized and NPU model repos are on [Hugging Face](https://huggingface.co/Xylolabs).
+Our own repos are Apache-2.0, except the three Linux drivers (GPL-2.0). The forks keep their upstream licenses. Over 1,100 quantized and NPU model repos are on [Hugging Face](https://huggingface.co/Xylolabs).
 
 <details>
 <summary><strong>Hugging Face Kernel Hub packages</strong></summary>
@@ -108,7 +108,7 @@ Started from signal research at Seoul National University in 2019; incorporated 
 
 ### Trademarks
 
-Independent community projects; not affiliated with, endorsed by, or sponsored by Tenstorrent Inc., DEEPX Co., Ltd., Mobilint, Inc., or Qualcomm Incorporated. Tenstorrent, Tensix, Blackhole, Wormhole, DEEPX, DX-M1, Mobilint, ARIES, Qualcomm, Dragonwing, and Hexagon are trademarks or registered trademarks of their respective owners.
+Independent community projects; not affiliated with, endorsed by, or sponsored by Tenstorrent Inc., DEEPX Co., Ltd., Mobilint, Inc., or Qualcomm Incorporated. Tenstorrent, Tensix, Blackhole, Wormhole, DEEPX, DX-M1, Mobilint, ARIES, REGULUS, Qualcomm, Dragonwing, and Hexagon are trademarks or registered trademarks of their respective owners.
 Apple and Core ML are trademarks of Apple Inc.
 
 Copyright (c) 2026 Jiyong Youn (hletrd), Xylolabs Inc.
