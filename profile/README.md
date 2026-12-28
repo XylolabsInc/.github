@@ -4,9 +4,9 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/mark_dark.png" />
     <source media="(prefers-color-scheme: light)" srcset="assets/mark_light.png" />
-    <img src="assets/mark_light.png" width="80" alt="Xylolabs" />
+    <img src="assets/mark_light.png" width="80" alt="Xylolabs (자일로랩스)" />
   </picture>
-  <h1>Xylolabs Inc. (자일로랩스)</h1>
+  <h1>Xylolabs Inc.</h1>
   <p>On-device AI for industrial equipment</p>
 </div>
 
@@ -47,7 +47,7 @@ xylo-npu run fixture/tiny-DEEPX "Hello" --mock   # prints: mock dx-m1
 - [pcie-usb-open-driver](https://github.com/XylolabsInc/pcie-usb-open-driver) lets a program on Linux or macOS use a PCIe card in an ASM2464PD dock over USB 3 (GPL-2.0).
 - Also here: [omnievie-mlx](https://github.com/XylolabsInc/omnievie-mlx) (OmniEVIE-4B retrieval on Apple Silicon), and our forks of [llama.cpp](https://github.com/XylolabsInc/llama.cpp) (OmniEVIE-4B embeddings) and [ffmpeg](https://github.com/XylolabsInc/ffmpeg) (Tensix video codecs).
 
-Our own repos are Apache-2.0, except the three Linux drivers (GPL-2.0). The forks keep their upstream licenses. Over 1,100 quantized and NPU model repos are on [Hugging Face](https://huggingface.co/Xylolabs).
+Our own repos are Apache-2.0, except the drivers (GPL-2.0). The forks keep their upstream licenses. Over 1,100 quantized and NPU model repos are on [Hugging Face](https://huggingface.co/Xylolabs).
 
 <details>
 <summary><strong>Hugging Face Kernel Hub packages</strong></summary>
