@@ -12,7 +12,7 @@
 
 We build on-device AI, sensor boards, and robots for industrial equipment, and an open software stack for NPUs.
 
-[Model Zoo](https://modelzoo.xylolabs.com) · [![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/Xylolabs) · [Recent frontier collection](https://huggingface.co/collections/Xylolabs/recent-frontier-releases-6b0445748de2afad46cab424) · [Xylolabs](https://xylolabs.com)
+[Model Zoo](https://modelzoo.xylolabs.com) · [Hugging Face](https://huggingface.co/Xylolabs) · [Recent frontier collection](https://huggingface.co/collections/Xylolabs/recent-frontier-releases-6b0445748de2afad46cab424) · [Xylolabs](https://xylolabs.com)
 
 ---
 
