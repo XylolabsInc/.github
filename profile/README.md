@@ -18,9 +18,9 @@ We build on-device AI, sensor boards, and robots for industrial equipment, and a
 
 ### NPU stack
 
-[xyloNPU](https://github.com/XylolabsInc/xyloNPU) is one text-generation runtime with backends for DEEPX DX-M1, Mobilint ARIES, Tenstorrent Tensix, QCS6490 DragonWing and Apple Neural Engine. Its `ane` backend runs compatible `-CoreML` language model exports on macOS 15 or later. It has a Rust scheduler, a CLI, a Python API and a local chat completions server, and it picks the backend from the suffix of the Hugging Face repo name.
+[xyloNPU](https://github.com/XylolabsInc/xyloNPU) is one text-generation runtime with backends for DEEPX DX-M1, Mobilint ARIES, Tenstorrent Tensix, QCS6490 DragonWing and the Apple Neural Engine. Its `ane` backend runs compatible `-CoreML` language model exports on macOS 15 or later. It has a Rust scheduler, a CLI, a Python API and a local chat completions server, and it picks the backend from the suffix of the Hugging Face repo name.
 
-It runs whole models on Tenstorrent, MLA100 and DX-M1 cards, one card at a time; QCS6490 has only a mock mode so far. For the tools of one chip, start with its repo in the table.
+It runs whole models on the MLA100, the DX-M1, Tenstorrent cards and the Apple Neural Engine, one device at a time; QCS6490 is mock only. We have run Qwen3-1.7B on the MLA100, Qwen3-0.6B on the DX-M1 and a Tenstorrent card, and both on a Mac mini M4; for other models, start with the repo in the table.
 
 | Chip | Start with | Parts |
 |---|---|---|
@@ -31,10 +31,10 @@ It runs whole models on Tenstorrent, MLA100 and DX-M1 cards, one card at a time;
 | QCS6490 DragonWing | A [QC model repo](https://huggingface.co/collections/Xylolabs/qc-npu-6b20b3ad5ccd0c43fe27dd87); each one includes its run script | QNN context binaries for the Qualcomm Hexagon NPU |
 | Apple Neural Engine | [Core ML collection](https://huggingface.co/collections/Xylolabs/core-ml-6b2de88f42edd3aa7ca91c85) | Core ML packages with a run script in each model repo |
 
-Try xyloNPU without a card or a model download. You need Python 3.14, Rust 1.85 or newer, and uv:
+Try xyloNPU without a card or a model download. You need Python 3.14, Rust 1.100 or newer, and uv:
 
 ```sh
-git clone --branch v0.3.0 --depth 1 https://github.com/XylolabsInc/xyloNPU.git && cd xyloNPU
+git clone --branch v0.4.0 --depth 1 https://github.com/XylolabsInc/xyloNPU.git && cd xyloNPU
 uv venv --python 3.14 && . .venv/bin/activate
 uv pip install .
 xylo-npu run fixture/tiny-DEEPX "Hello" --mock   # prints: mock dx-m1
@@ -44,10 +44,10 @@ xylo-npu run fixture/tiny-DEEPX "Hello" --mock   # prints: mock dx-m1
 - [npu-benchmarks](https://github.com/XylolabsInc/npu-benchmarks) has our speed, power and accuracy measurements for these chips.
 - [dx-openpilot](https://github.com/XylolabsInc/dx-openpilot) builds openpilot's driving and driver-monitoring models for the DX-M1.
 - [tensix-video](https://github.com/XylolabsInc/tensix-video) decodes and encodes VP9, H.264, HEVC and AV1 on Tensix.
-- [pcie-usb-open-driver](https://github.com/XylolabsInc/pcie-usb-open-driver) lets a program on Linux or macOS use a PCIe card in an ASM2464PD dock over USB 3 (GPL-2.0).
-- Also here: [omnievie-mlx](https://github.com/XylolabsInc/omnievie-mlx) (OmniEVIE-4B retrieval on Apple Silicon), and our forks of [llama.cpp](https://github.com/XylolabsInc/llama.cpp) (OmniEVIE-4B embeddings) and [ffmpeg](https://github.com/XylolabsInc/ffmpeg) (Tensix video codecs).
+- [pcie-usb-open-driver](https://github.com/XylolabsInc/pcie-usb-open-driver) lets a program on Linux or macOS use a PCIe card in an ASM2464PD dock over USB 3.
+- Also here: [Xylolabs-Knowledge-Engine](https://github.com/XylolabsInc/Xylolabs-Knowledge-Engine) (search and answers over Slack, Discord, Google Workspace and Notion), [omnievie-mlx](https://github.com/XylolabsInc/omnievie-mlx) (OmniEVIE-4B retrieval on Apple Silicon), and our forks of [llama.cpp](https://github.com/XylolabsInc/llama.cpp) (OmniEVIE-4B, Ling-3.3-flash, GLM-5.4 and LingDT, each on its own branch), [exllamav3](https://github.com/XylolabsInc/exllamav3) (GLM-5.4 and Ling-3.3-flash, also on branches) and [ffmpeg](https://github.com/XylolabsInc/ffmpeg) (Tensix video codecs).
 
-Our own repos are Apache-2.0, except the drivers (GPL-2.0). The forks keep their upstream licenses. Over 1,100 quantized and NPU model repos are on [Hugging Face](https://huggingface.co/Xylolabs).
+Our own repos are Apache-2.0, except the drivers (GPL-2.0). The forks keep their upstream licenses. About 1,200 quantized and NPU model repos are on [Hugging Face](https://huggingface.co/Xylolabs).
 
 <details>
 <summary><strong>Hugging Face Kernel Hub packages</strong></summary>
