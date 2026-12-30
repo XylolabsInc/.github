@@ -47,7 +47,7 @@ xylo-npu run fixture/tiny-DEEPX "Hello" --mock   # prints: mock dx-m1
 - [pcie-usb-open-driver](https://github.com/XylolabsInc/pcie-usb-open-driver) lets a program on Linux or macOS use a PCIe card in an ASM2464PD dock over USB 3.
 - Also here: [Xylolabs-Knowledge-Engine](https://github.com/XylolabsInc/Xylolabs-Knowledge-Engine) (search and answers over Slack, Discord, Google Workspace and Notion), [omnievie-mlx](https://github.com/XylolabsInc/omnievie-mlx) (OmniEVIE-4B retrieval on Apple Silicon), and our forks of [llama.cpp](https://github.com/XylolabsInc/llama.cpp) (OmniEVIE-4B, Ling-3.3-flash, GLM-5.4 and LingDT, each on its own branch), [exllamav3](https://github.com/XylolabsInc/exllamav3) (GLM-5.4 and Ling-3.3-flash, also on branches) and [ffmpeg](https://github.com/XylolabsInc/ffmpeg) (Tensix video codecs).
 
-Our own repos are Apache-2.0, except the drivers (GPL-2.0). The forks keep their upstream licenses. About 1,200 quantized and NPU model repos are on [Hugging Face](https://huggingface.co/Xylolabs).
+Our own repos are Apache-2.0, except the drivers (GPL-2.0) and the compiler, runtime and suite for Mobilint (GPL-3.0). The forks keep their upstream licenses. About 1,200 quantized and NPU model repos are on [Hugging Face](https://huggingface.co/Xylolabs).
 
 <details>
 <summary><strong>Hugging Face Kernel Hub packages</strong></summary>
