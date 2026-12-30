@@ -40,7 +40,7 @@ uv pip install .
 xylo-npu run fixture/tiny-DEEPX "Hello" --mock   # prints: mock dx-m1
 ```
 
-- [tinygrad-xyloNPU](https://github.com/XylolabsInc/tinygrad-xyloNPU) adds a DX-M1 backend to tinygrad 0.15.0. It runs static W8 projections, on the host simulator by default.
+- [tinygrad-xyloNPU](https://github.com/XylolabsInc/tinygrad-xyloNPU) adds DX-M1, Tensix and QCS6490 DragonWing backends to tinygrad 0.15.0. A supported matmul, Linear or Conv2d runs on the NPU, and tinygrad's CPU kernels run the rest.
 - [npu-benchmarks](https://github.com/XylolabsInc/npu-benchmarks) has our speed, power and accuracy measurements for these chips.
 - [dx-openpilot](https://github.com/XylolabsInc/dx-openpilot) builds openpilot's driving and driver-monitoring models for the DX-M1.
 - [tensix-video](https://github.com/XylolabsInc/tensix-video) decodes and encodes VP9, H.264, HEVC and AV1 on Tensix.
