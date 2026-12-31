@@ -14,13 +14,13 @@
 
 ### NPU stack
 
-[xyloNPU](https://github.com/XylolabsInc/xyloNPU) runs language models on the DX-M1, the MLA100, Tenstorrent cards and the Apple Neural Engine.
+[xyloNPU](https://github.com/XylolabsInc/xyloNPU) runs language models on the DX-M1, Tenstorrent cards and the Apple Neural Engine.
+
+Does not support Mobilint NPUs.
 
 | Chip | Start with |
 |---|---|
 | DEEPX DX-M1 | [dx-open-suite](https://github.com/XylolabsInc/dx-open-suite): driver, runtime and compiler |
-| Mobilint ARIES (MLA100) | [mblt-open-suite](https://github.com/XylolabsInc/mblt-open-suite): driver, runtime and compiler |
-| Mobilint REGULUS (MLD-R1) | [regulus-open-driver](https://github.com/XylolabsInc/regulus-open-driver): Linux USB driver, in development |
 | Tenstorrent Tensix | [oTensix](https://github.com/XylolabsInc/oTensix) (model server), [tensix-runner](https://github.com/XylolabsInc/tensix-runner) (CLI), [tt-strata](https://github.com/XylolabsInc/tt-strata) (large MoE models) |
 | QCS6490 DragonWing | [QC models](https://huggingface.co/collections/Xylolabs/qc-npu-6b20b3ad5ccd0c43fe27dd87), each with a run script |
 | Apple Neural Engine | [Core ML models](https://huggingface.co/collections/Xylolabs/core-ml-6b2de88f42edd3aa7ca91c85), each with a run script |
@@ -72,7 +72,7 @@ Also here: [npu-benchmarks](https://github.com/XylolabsInc/npu-benchmarks), [tin
 
 ### Trademarks
 
-Independent community projects; not affiliated with, endorsed by, or sponsored by Tenstorrent Inc., DEEPX Co., Ltd., Mobilint, Inc., or Qualcomm Incorporated. Tenstorrent, Tensix, Blackhole, Wormhole, DEEPX, DX-M1, Mobilint, ARIES, REGULUS, Qualcomm, Dragonwing, and Hexagon are trademarks or registered trademarks of their respective owners.
+Independent community projects; not affiliated with, endorsed by, or sponsored by Tenstorrent Inc., DEEPX Co., Ltd., or Qualcomm Incorporated. Tenstorrent, Tensix, Blackhole, Wormhole, DEEPX, DX-M1, Qualcomm, Dragonwing, and Hexagon are trademarks or registered trademarks of their respective owners.
 Apple and Core ML are trademarks of Apple Inc.
 
 Copyright (c) 2026 Jiyong Youn (hletrd), Xylolabs Inc.
