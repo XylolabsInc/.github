@@ -38,9 +38,9 @@ Also here: [npu-benchmarks](https://github.com/XylolabsInc/npu-benchmarks), [tin
 
 | Metric | Value | Metric | Value |
 |--------|-------|--------|-------|
-| **Estimated LOC** | 18.6M | **Active days (1y)** | 366 |
-| **Total Commits** | 62.6K | **Avg / week (90d)** | 2.2K |
-| **Commits (30d)** | 18.4K | **Peak weekday** | Tue |
+| **Estimated LOC** | 18.7M | **Active days (1y)** | 366 |
+| **Total Commits** | 62.9K | **Avg / week (90d)** | 2.4K |
+| **Commits (30d)** | 18.5K | **Peak weekday** | Tue |
 | **Contributors** | 4 | | |
 
 #### Languages
@@ -59,13 +59,13 @@ Also here: [npu-benchmarks](https://github.com/XylolabsInc/npu-benchmarks), [tin
 
 ![Weekly Punch Card](assets/punchcard.svg)
 
-<sub>Peak hour: Tue 12:00 KST (780 commits).</sub>
+<sub>Peak hour: Tue 12:00 KST (807 commits).</sub>
 
 #### Contributor Insights
 
 ![Contributors](assets/contributors.svg)
 
-<sub>Last updated: 2027-01-01</sub>
+<sub>Last updated: 2027-01-02</sub>
 <!-- STATS_END -->
 
 </details>
